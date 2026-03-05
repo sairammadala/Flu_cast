@@ -1,0 +1,3306 @@
+{
+  "38.201_-84.873_25.0": [
+    {
+      "name": "Unnamed Facility",
+      "type": "clinic",
+      "lat": 38.1942463,
+      "lon": -84.8796972,
+      "distance_km": 0.93,
+      "address": "220, Conway Street, Frankfort, KY, 40601",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 38.1953272,
+      "lon": -84.8300006,
+      "distance_km": 3.83,
+      "address": "385, Versailles Road, Frankfort, KY, 40601",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "CVS Pharmacy",
+      "type": "pharmacy",
+      "lat": 38.1717673,
+      "lon": -84.8980406,
+      "distance_km": 3.89,
+      "address": null,
+      "phone": null,
+      "website": "https://www.cvs.com/store-locator/frankfort-ky-pharmacies/1227-us-hwy-127-s-frankfort-ky-40601/storeid=10687"
+    },
+    {
+      "name": "The Little Clinic",
+      "type": "doctors",
+      "lat": 38.1658034,
+      "lon": -84.8959118,
+      "distance_km": 4.37,
+      "address": "1309, 127 South, Frankfort, KY, 40601",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Frankfort Regional Medical Center",
+      "type": "hospital",
+      "lat": 38.1601863,
+      "lon": -84.9066313,
+      "distance_km": 5.38,
+      "address": "299, Kings Daughters Drive, Frankfort, 40601",
+      "phone": "+1 502 875 5240",
+      "website": "https://frankfortregional.com/"
+    },
+    {
+      "name": "Bluegrass Community Hospital",
+      "type": "hospital",
+      "lat": 38.0550423,
+      "lon": -84.723394,
+      "distance_km": 20.86,
+      "address": "360, Amsden Avenue, Versailles, 40383",
+      "phone": "+1 859 873 3111",
+      "website": "https://www.bluegrasscommunityhospital.com/"
+    },
+    {
+      "name": "Kroger Pharmacy",
+      "type": "pharmacy",
+      "lat": 38.0526755,
+      "lon": -84.7106414,
+      "distance_km": 21.77,
+      "address": null,
+      "phone": null,
+      "website": "https://www.kroger.com/stores/pharmacy/ky/versailles/024/00774"
+    }
+  ],
+  "39.29_-76.612_25.0": [
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 39.290302,
+      "lon": -76.6141958,
+      "distance_km": 0.17,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "AHF Healthcare Center - Baltimore",
+      "type": "clinic",
+      "lat": 39.2909784,
+      "lon": -76.6145525,
+      "distance_km": 0.21,
+      "address": "11, East Lexington Street, Baltimore, MD, 21202",
+      "phone": null,
+      "website": "https://locations.hivcare.org/md-baltimore-hcc73"
+    },
+    {
+      "name": "Mercy Medical Center",
+      "type": "hospital",
+      "lat": 39.2930105,
+      "lon": -76.6124469,
+      "distance_km": 0.29,
+      "address": "345, Saint Paul Place, Baltimore, 21202",
+      "phone": "+1 410 332 9000",
+      "website": "https://mdmercy.com/"
+    },
+    {
+      "name": "Business and Employee Health Services",
+      "type": "clinic",
+      "lat": 39.2934397,
+      "lon": -76.6124465,
+      "distance_km": 0.34,
+      "address": "323, North Calvert Street",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "CVS Pharmacy",
+      "type": "pharmacy",
+      "lat": 39.2869228,
+      "lon": -76.6089226,
+      "distance_km": 0.48,
+      "address": null,
+      "phone": null,
+      "website": "https://www.cvs.com/store-locator/baltimore-md-pharmacies/400-east-pratt-st-baltimore-md-21202/storeid=540"
+    },
+    {
+      "name": "Lexington Pharmacy",
+      "type": "pharmacy",
+      "lat": 39.289486,
+      "lon": -76.6192656,
+      "distance_km": 0.62,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Kaiser Permanente",
+      "type": "clinic",
+      "lat": 39.2869461,
+      "lon": -76.6036967,
+      "distance_km": 0.83,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "University of Maryland Medical Center Pharmacy",
+      "type": "pharmacy",
+      "lat": 39.288813,
+      "lon": -76.6220784,
+      "distance_km": 0.87,
+      "address": "11, South Paca Street, Baltimore, MD, 21201",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "University of Family & Community Medicine",
+      "type": "clinic",
+      "lat": 39.2877846,
+      "lon": -76.6219777,
+      "distance_km": 0.89,
+      "address": "29, South Paca Street, Baltimore, MD, 21201",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "University of Maryland Coordinated Care Center",
+      "type": "clinic",
+      "lat": 39.2879681,
+      "lon": -76.6224292,
+      "distance_km": 0.92,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Mount Vernon Spine & Rehab",
+      "type": "clinic",
+      "lat": 39.2994061,
+      "lon": -76.6121702,
+      "distance_km": 1.0,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Divine Marcy Inc. Counseling & Life Coaching",
+      "type": "clinic",
+      "lat": 39.2994445,
+      "lon": -76.6121747,
+      "distance_km": 1.01,
+      "address": null,
+      "phone": "+1 410 685 2830",
+      "website": null
+    },
+    {
+      "name": "Eastern Sexual Health Clinic",
+      "type": "clinic",
+      "lat": 39.2925438,
+      "lon": -76.6008135,
+      "distance_km": 1.01,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Baltimore Veterans Affairs Medical Center",
+      "type": "hospital",
+      "lat": 39.2897278,
+      "lon": -76.6244659,
+      "distance_km": 1.06,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "University of Maryland Hospital",
+      "type": "hospital",
+      "lat": 39.2882469,
+      "lon": -76.6246204,
+      "distance_km": 1.1,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Mt. Vernon Pharmacy",
+      "type": "pharmacy",
+      "lat": 39.2998298,
+      "lon": -76.617652,
+      "distance_km": 1.15,
+      "address": null,
+      "phone": "+1 410-539-8030",
+      "website": "https://mtvernonpharmacy.com/"
+    },
+    {
+      "name": "University of Maryland Urgent Care",
+      "type": "clinic",
+      "lat": 39.2869538,
+      "lon": -76.6253761,
+      "distance_km": 1.2,
+      "address": "105, Penn Street, Baltimore, MD, 21201",
+      "phone": null,
+      "website": "https://www.umms.org/health-services/urgent-care"
+    },
+    {
+      "name": "Shock Trauma",
+      "type": "hospital",
+      "lat": 39.2878996,
+      "lon": -76.625766,
+      "distance_km": 1.2,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "CVS Pharmacy",
+      "type": "pharmacy",
+      "lat": 39.2841007,
+      "lon": -76.6004663,
+      "distance_km": 1.23,
+      "address": "630, South Exeter Street, Baltimore, MD, 21202",
+      "phone": null,
+      "website": "https://www.cvs.com/store-locator/baltimore-md-pharmacies/630-exeter-st-baltimore-md-21202/storeid=7952"
+    },
+    {
+      "name": "UM Medical Center Midtown Campus (UMMC)",
+      "type": "hospital",
+      "lat": 39.299747,
+      "lon": -76.6208259,
+      "distance_km": 1.28,
+      "address": "827, Linden Avenue, Baltimore, MD, 21201",
+      "phone": "211",
+      "website": "https://ummidtown.org/"
+    }
+  ],
+  "40.273_-76.887_25.0": [
+    {
+      "name": "UPMC Children's Community Pediatrics",
+      "type": "clinic",
+      "lat": 40.2703913,
+      "lon": -76.8925233,
+      "distance_km": 0.58,
+      "address": "1433, North 2nd Street, Harrisburg, PA, 17102",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Planned Parenthood",
+      "type": "clinic",
+      "lat": 40.2708652,
+      "lon": -76.8936128,
+      "distance_km": 0.64,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Rite Aid",
+      "type": "pharmacy",
+      "lat": 40.2611333,
+      "lon": -76.8806123,
+      "distance_km": 1.44,
+      "address": "304, Market Street, Harrisburg, PA, 17101",
+      "phone": null,
+      "website": "https://www.riteaid.com/locations/pa/harrisburg/304-market-street.html"
+    },
+    {
+      "name": "Alex Grass Medical Sciences Building, UPMC Harrisburg",
+      "type": "clinic",
+      "lat": 40.2584313,
+      "lon": -76.8802424,
+      "distance_km": 1.73,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "UPMC Harrisburg",
+      "type": "hospital",
+      "lat": 40.2577231,
+      "lon": -76.8797099,
+      "distance_km": 1.82,
+      "address": "111, South Front Street, Harrisburg, 17101",
+      "phone": "+1 717 7823131",
+      "website": "https://www.upmc.com/locations/hospitals/harrisburg"
+    },
+    {
+      "name": "UPMC Pinnacle Polyclinic Campus",
+      "type": "hospital",
+      "lat": 40.2873732,
+      "lon": -76.8986252,
+      "distance_km": 1.87,
+      "address": "2501, North 3rd Street, Harrisburg, 17110",
+      "phone": null,
+      "website": "https://www.pinnaclehealth.org/"
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "hospital",
+      "lat": 40.2650619,
+      "lon": -76.8653241,
+      "distance_km": 2.03,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Crumay Parnes Associates, Inc.",
+      "type": "clinic",
+      "lat": 40.2604771,
+      "lon": -76.9185758,
+      "distance_km": 3.05,
+      "address": "104, Erford Road, Camp Hill, PA, 17011",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Fresenius Kidney Care",
+      "type": "clinic",
+      "lat": 40.2593754,
+      "lon": -76.9201759,
+      "distance_km": 3.23,
+      "address": "240, Grandview Avenue, Camp Hill, PA, 17011",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Behavioral Health Consultants",
+      "type": "doctors",
+      "lat": 40.2500861,
+      "lon": -76.9129105,
+      "distance_km": 3.4,
+      "address": "645, 12th Street, Lemoyne, PA, 17043",
+      "phone": "+1 717 730 2090",
+      "website": "https://www.bhclanc.com/locations/lemoyne"
+    },
+    {
+      "name": "Penn State Health Holy Spirit Medical Center",
+      "type": "hospital",
+      "lat": 40.2535249,
+      "lon": -76.9218766,
+      "distance_km": 3.7,
+      "address": "503, North 21st Street, Camp Hill, PA, 17011",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Pennsylvania Gastroenterology Consultants",
+      "type": "doctors",
+      "lat": 40.2544536,
+      "lon": -76.9246065,
+      "distance_km": 3.83,
+      "address": "899, Poplar Church Road, Camp Hill, PA, 17011",
+      "phone": "+1 717 763 0430",
+      "website": "https://pagiconsultants.com/contact.php"
+    },
+    {
+      "name": "Penn State Urgent Care",
+      "type": "clinic",
+      "lat": 40.2512901,
+      "lon": -76.9221257,
+      "distance_km": 3.87,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Rite Aid",
+      "type": "pharmacy",
+      "lat": 40.2424168,
+      "lon": -76.9082327,
+      "distance_km": 3.88,
+      "address": null,
+      "phone": null,
+      "website": "https://www.riteaid.com/locations/pa/lemoyne/1137-market-street.html"
+    },
+    {
+      "name": "Family Practice Center, PC",
+      "type": "doctors",
+      "lat": 40.2358218,
+      "lon": -76.877153,
+      "distance_km": 4.23,
+      "address": "1515, Bridge Street, New Cumberland, PA, 17070",
+      "phone": "+1 717-695-4084",
+      "website": "https://www.fpcdoctors.com/locations/new-cumberland-ameigh"
+    },
+    {
+      "name": "Rite Aid",
+      "type": "pharmacy",
+      "lat": 40.3010762,
+      "lon": -76.9289514,
+      "distance_km": 4.74,
+      "address": null,
+      "phone": null,
+      "website": "https://www.riteaid.com/locations/pa/enola/455-k-north-enola-road.html"
+    },
+    {
+      "name": "CVS Pharmacy",
+      "type": "pharmacy",
+      "lat": 40.2308072,
+      "lon": -76.8929531,
+      "distance_km": 4.74,
+      "address": null,
+      "phone": null,
+      "website": "https://www.cvs.com/store-locator/camp-hill-pa-pharmacies/1116-carlisle-rd-camp-hill-pa-17011/storeid=1630"
+    },
+    {
+      "name": "Geisinger Holy Spirit Primary Care",
+      "type": "hospital",
+      "lat": 40.2889908,
+      "lon": -76.9455887,
+      "distance_km": 5.3,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Penn State Health Medical Group - Pennsboro Commons Primary Care and Pediatrics",
+      "type": "clinic",
+      "lat": 40.2869445,
+      "lon": -76.9466059,
+      "distance_km": 5.31,
+      "address": "310, East Penn Drive, Enola, PA, 17025",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Fresenius Kidney Care Freedom Center Of Central PA",
+      "type": "clinic",
+      "lat": 40.2899968,
+      "lon": -76.9466944,
+      "distance_km": 5.42,
+      "address": "390, East Penn Drive, Enola, PA, 17025",
+      "phone": null,
+      "website": null
+    }
+  ],
+  "44.311_-69.779_25.0": [
+    {
+      "name": "MaineGeneral Bariatric Center",
+      "type": "doctors",
+      "lat": 44.3131205,
+      "lon": -69.7684451,
+      "distance_km": 0.92,
+      "address": "6, East Chestnut Street, Augusta, ME, 04330",
+      "phone": "+1-207-626-1078",
+      "website": "https://www.mainegeneral.org/Pages/Care-and-Services-A-Z/Bariatric-Center.aspx"
+    },
+    {
+      "name": "CVS Pharmacy",
+      "type": "pharmacy",
+      "lat": 44.3098451,
+      "lon": -69.7910454,
+      "distance_km": 0.92,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Crisis & Counseling Centers",
+      "type": "doctors",
+      "lat": 44.3119691,
+      "lon": -69.7658449,
+      "distance_km": 1.1,
+      "address": "10, Caldwell Road, Augusta, ME, 04330",
+      "phone": "+1 888-568-1112",
+      "website": null
+    },
+    {
+      "name": "Kennebec Behavioral Health - Augusta Clinic",
+      "type": "doctors",
+      "lat": 44.3125197,
+      "lon": -69.7648576,
+      "distance_km": 1.18,
+      "address": "66, Stone Street, Augusta, ME, 04330",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Laney Chiropractic Clinic",
+      "type": "doctors",
+      "lat": 44.310784,
+      "lon": -69.795028,
+      "distance_km": 1.24,
+      "address": "213, Capitol Street, Augusta, ME, 04330",
+      "phone": "+1-207-623-4222",
+      "website": null
+    },
+    {
+      "name": "Riverview Psychiatric Center",
+      "type": "hospital",
+      "lat": 44.3002206,
+      "lon": -69.7707405,
+      "distance_km": 1.35,
+      "address": "250, Arsenal Street, Augusta, ME, 04330",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Riverview Psychiatric Center",
+      "type": "hospital",
+      "lat": 44.2998261,
+      "lon": -69.7700831,
+      "distance_km": 1.41,
+      "address": "250, Arsenal Street, Augusta, ME, 04330",
+      "phone": "+1-207-624-3900",
+      "website": "https://www.maine.gov/dhhs/riverview/"
+    },
+    {
+      "name": "Rite Aid",
+      "type": "pharmacy",
+      "lat": 44.3246235,
+      "lon": -69.7628262,
+      "distance_km": 2.05,
+      "address": "117, Riverside Drive, Augusta, ME, 04330",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Augusta Rehabilitation Center",
+      "type": "doctors",
+      "lat": 44.3069524,
+      "lon": -69.753213,
+      "distance_km": 2.13,
+      "address": "188, Eastern Avenue, Augusta, ME, 04330",
+      "phone": "+1-207-622-3121",
+      "website": "https://augustacenterrehab.com/"
+    },
+    {
+      "name": "Hannaford",
+      "type": "pharmacy",
+      "lat": 44.3134206,
+      "lon": -69.8122497,
+      "distance_km": 2.62,
+      "address": "29, Whitten Road, ME, 04330",
+      "phone": "+1-207-622-3136",
+      "website": "https://www.hannaford.com/"
+    },
+    {
+      "name": "ConvenientMD",
+      "type": "clinic",
+      "lat": 44.3162304,
+      "lon": -69.8128771,
+      "distance_km": 2.73,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Walmart Pharmacy",
+      "type": "pharmacy",
+      "lat": 44.3436515,
+      "lon": -69.7893306,
+      "distance_km": 3.76,
+      "address": null,
+      "phone": null,
+      "website": "https://www.walmart.com/store/2046-augusta-me/pharmacy"
+    },
+    {
+      "name": "Harold Alfond Center",
+      "type": "clinic",
+      "lat": 44.3634919,
+      "lon": -69.7850163,
+      "distance_km": 5.9,
+      "address": "361, Old Belgrade Road, Augusta, ME, 04330",
+      "phone": "+1-207-621-6100",
+      "website": "https://www.mainegeneral.org/Pages/Home.aspx"
+    },
+    {
+      "name": "MaineGeneral Medical Center - Alfond Center for Health",
+      "type": "hospital",
+      "lat": 44.3641159,
+      "lon": -69.7801671,
+      "distance_km": 5.95,
+      "address": "35, Medical Center Parkway, Augusta, ME, 04330",
+      "phone": "+1-207-626-1000",
+      "website": "https://www.mainegeneral.org/"
+    },
+    {
+      "name": "MaineGeneral Express Care",
+      "type": "hospital",
+      "lat": 44.3652997,
+      "lon": -69.7957412,
+      "distance_km": 6.22,
+      "address": "15, Enterprise Drive, Augusta, ME, 04330",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Togus Veterans Affairs Medical Center",
+      "type": "hospital",
+      "lat": 44.278453,
+      "lon": -69.7038007,
+      "distance_km": 7.01,
+      "address": "1, VA Center, Chelsea, ME, 04330",
+      "phone": "+1-207-623-8411",
+      "website": "https://www.maine.va.gov/"
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 44.2333567,
+      "lon": -69.7732917,
+      "distance_km": 8.6,
+      "address": "9, Spring Street, Gardiner, ME, 04345",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 44.2333578,
+      "lon": -69.7732989,
+      "distance_km": 8.6,
+      "address": "9, Spring Street, 04345",
+      "phone": "+1 207-582-3051",
+      "website": "https://www.walgreens.com/locator/walgreens-9+spring+st-gardiner-me-04345/id=19285"
+    },
+    {
+      "name": "Maine General Express Care",
+      "type": "clinic",
+      "lat": 44.1833976,
+      "lon": -69.8259942,
+      "distance_km": 14.62,
+      "address": "04345",
+      "phone": "+1 207-588-3530",
+      "website": "https://www.mainegeneral.org/locations/locations-profile/?id=179"
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "doctors",
+      "lat": 44.2559891,
+      "lon": -69.546834,
+      "distance_km": 19.49,
+      "address": "47, Main Street, Whitefield, ME, 04353",
+      "phone": null,
+      "website": null
+    }
+  ],
+  "38.35_-81.633_25.0": [
+    {
+      "name": "Saint Francis Hospital",
+      "type": "hospital",
+      "lat": 38.3539623,
+      "lon": -81.6326547,
+      "distance_km": 0.46,
+      "address": "333, Laidley Street, Charleston, 25301",
+      "phone": "+1 304 347 6500",
+      "website": "http://www.stfrancishospital.com/"
+    },
+    {
+      "name": "KCEAA Clinic",
+      "type": "clinic",
+      "lat": 38.3496343,
+      "lon": -81.6271428,
+      "distance_km": 0.48,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "One Day Surgery Center",
+      "type": "clinic",
+      "lat": 38.3541671,
+      "lon": -81.6317958,
+      "distance_km": 0.49,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Charleston Area Medical Center General Hospital",
+      "type": "hospital",
+      "lat": 38.3477598,
+      "lon": -81.6272555,
+      "distance_km": 0.52,
+      "address": "501, Morris Street, Charleston, 25301",
+      "phone": null,
+      "website": "https://www.camc.org/gh"
+    },
+    {
+      "name": "Mindari Eye Center",
+      "type": "clinic",
+      "lat": 38.3546874,
+      "lon": -81.632425,
+      "distance_km": 0.54,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Charleston Surgical Hospital",
+      "type": "hospital",
+      "lat": 38.3435143,
+      "lon": -81.629985,
+      "distance_km": 0.74,
+      "address": "1306, Kanawha Boulevard East, Charleston, 25301",
+      "phone": "+1 304 343 4371",
+      "website": "https://charlestonsurgicalhospital.com/"
+    },
+    {
+      "name": "Dr. Gaal",
+      "type": "doctors",
+      "lat": 38.3544452,
+      "lon": -81.6388245,
+      "distance_km": 0.75,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Kinetic Health Care",
+      "type": "clinic",
+      "lat": 38.3522004,
+      "lon": -81.6410008,
+      "distance_km": 0.78,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Charleston Area Medical Center - Women and Children's Hospital",
+      "type": "hospital",
+      "lat": 38.3591999,
+      "lon": -81.6378667,
+      "distance_km": 1.14,
+      "address": "800, Pennsylvania Avenue, Charleston, 25302",
+      "phone": null,
+      "website": "https://www.camc.org/wch"
+    },
+    {
+      "name": "Fruth Pharmacy",
+      "type": "pharmacy",
+      "lat": 38.3593629,
+      "lon": -81.6257616,
+      "distance_km": 1.22,
+      "address": "10, Spring Street, Charleston, WV, 25302",
+      "phone": "+1-304-553-0320",
+      "website": null
+    },
+    {
+      "name": "Rx by Tel Pharmacy & Vitamin Center",
+      "type": "pharmacy",
+      "lat": 38.362839,
+      "lon": -81.6423297,
+      "distance_km": 1.68,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Bone and Joint Surgeons",
+      "type": "clinic",
+      "lat": 38.3587356,
+      "lon": -81.5997097,
+      "distance_km": 3.04,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "CAMC Weight Loss Center & Sports Medicine Center",
+      "type": "clinic",
+      "lat": 38.3567946,
+      "lon": -81.5986511,
+      "distance_km": 3.06,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Charleston Area Medical Center - Memorial Hospital",
+      "type": "hospital",
+      "lat": 38.3300317,
+      "lon": -81.6040866,
+      "distance_km": 3.32,
+      "address": "3200, Maccorkle Avenue Southeast, Charleston, 25304",
+      "phone": null,
+      "website": "http://camc.org/mh"
+    },
+    {
+      "name": "Trivillian's Pharmacy and Soda Fountain",
+      "type": "pharmacy",
+      "lat": 38.3295834,
+      "lon": -81.5987749,
+      "distance_km": 3.71,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "CAMC Cancer Center",
+      "type": "hospital",
+      "lat": 38.3274608,
+      "lon": -81.6000096,
+      "distance_km": 3.77,
+      "address": "3415, MacCorkle Avenue, Spencer, 25304",
+      "phone": "+1 304 388 8380",
+      "website": "http://www.camc.org/cancercenter"
+    },
+    {
+      "name": "Thomas Health",
+      "type": "clinic",
+      "lat": 38.3413673,
+      "lon": -81.6769349,
+      "distance_km": 3.98,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Thomas Health Diagnostic Center",
+      "type": "doctors",
+      "lat": 38.3408798,
+      "lon": -81.6769538,
+      "distance_km": 3.99,
+      "address": "1095, Fledderjohn Road, Charleston, WV, 25314",
+      "phone": "+1-304-345-4674",
+      "website": null
+    },
+    {
+      "name": "Rite Aid",
+      "type": "pharmacy",
+      "lat": 38.327202,
+      "lon": -81.5931003,
+      "distance_km": 4.26,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Holzer Clinic",
+      "type": "clinic",
+      "lat": 38.3698621,
+      "lon": -81.6969706,
+      "distance_km": 6.04,
+      "address": null,
+      "phone": null,
+      "website": null
+    }
+  ],
+  "30.267_-97.743_25.0": [
+    {
+      "name": "CVS Pharmacy",
+      "type": "pharmacy",
+      "lat": 30.2674506,
+      "lon": -97.7436121,
+      "distance_km": 0.06,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Total Men's Primary Care",
+      "type": "clinic",
+      "lat": 30.270474,
+      "lon": -97.7416678,
+      "distance_km": 0.39,
+      "address": "823, Congress Avenue, Austin, TX, 78701",
+      "phone": "+1-512-229-1533",
+      "website": null
+    },
+    {
+      "name": "Baylor Scott & White Clinic - Austin Downtown",
+      "type": "doctors",
+      "lat": 30.2631367,
+      "lon": -97.742809,
+      "distance_km": 0.45,
+      "address": "200, East Cesar Chavez Street, Austin, TX, 78701",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Travis County Wellness Clinic: Stewart Lynn N MD",
+      "type": "doctors",
+      "lat": 30.2733881,
+      "lon": -97.7438919,
+      "distance_km": 0.69,
+      "address": "1010, Lavaca Street, Austin, TX, 78701",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "University Physicians Group - Trinity",
+      "type": "doctors",
+      "lat": 30.2726575,
+      "lon": -97.7376331,
+      "distance_km": 0.8,
+      "address": "313, East 12th Street, Austin, TX, 78701",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Austin Travis County Mental Health: Anupindi Renu MD",
+      "type": "doctors",
+      "lat": 30.2576335,
+      "lon": -97.7479726,
+      "distance_km": 1.16,
+      "address": "105, W Riverside, Austin, TX, 78704",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Premier Health and Wellness",
+      "type": "doctors",
+      "lat": 30.2743968,
+      "lon": -97.753528,
+      "distance_km": 1.28,
+      "address": "1010, West 9th Street, Austin, TX, 78703",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Ascension Dell Seton Medical Center at The University of Texas",
+      "type": "hospital",
+      "lat": 30.2768959,
+      "lon": -97.7342948,
+      "distance_km": 1.37,
+      "address": "1500, Red River Street, Austin, 78701",
+      "phone": "+1-512-324-7990",
+      "website": "https://www.seton.net/locations/dell-seton/"
+    },
+    {
+      "name": "TonicMD Beauty & Medspa",
+      "type": "clinic",
+      "lat": 30.2619275,
+      "lon": -97.7269242,
+      "distance_km": 1.66,
+      "address": "1601, East 5th Street, Austin, TX, 78702",
+      "phone": null,
+      "website": "https://tonicmd.com"
+    },
+    {
+      "name": "MedSpring Urgent Care",
+      "type": "clinic",
+      "lat": 30.2595659,
+      "lon": -97.758408,
+      "distance_km": 1.7,
+      "address": "517, South Lamar Boulevard, Austin, TX, 78704",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "CommUnityCare - East",
+      "type": "doctors",
+      "lat": 30.259565,
+      "lon": -97.727545,
+      "distance_km": 1.72,
+      "address": "211, Comal Street, Austin, TX, 78702",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "CVS Pharmacy",
+      "type": "pharmacy",
+      "lat": 30.2835484,
+      "lon": -97.7416015,
+      "distance_km": 1.82,
+      "address": null,
+      "phone": null,
+      "website": "https://www.cvs.com/store-locator/austin-tx-pharmacies/2021-guadalupe-st-austin-tx-78705/storeid=17713"
+    },
+    {
+      "name": "Rebekah Baines Johnson Health Center",
+      "type": "clinic",
+      "lat": 30.252287,
+      "lon": -97.7335451,
+      "distance_km": 1.9,
+      "address": "15, Waller Street",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Anderson Health and Wellness Center",
+      "type": "doctors",
+      "lat": 30.2665272,
+      "lon": -97.7223808,
+      "distance_km": 1.99,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Nau's Enfield Drug",
+      "type": "pharmacy",
+      "lat": 30.2800157,
+      "lon": -97.7590733,
+      "distance_km": 2.09,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Beleza Surgery",
+      "type": "doctors",
+      "lat": 30.248758,
+      "lon": -97.75512,
+      "distance_km": 2.35,
+      "address": "1609, South 1st Street, Austin, TX, 78704",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Innate Beauty Medical Spa",
+      "type": "doctors",
+      "lat": 30.2486562,
+      "lon": -97.7551678,
+      "distance_km": 2.37,
+      "address": "1611, South 1st Street, Austin, TX, 78704",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Lamar Plaza Drug Store",
+      "type": "pharmacy",
+      "lat": 30.2520686,
+      "lon": -97.7637827,
+      "distance_km": 2.6,
+      "address": "1509, South Lamar Boulevard, Austin, TX, 78704",
+      "phone": "+1-512-442-6777",
+      "website": "https://martinswellness.com/lamar-plaza-drug-store"
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "doctors",
+      "lat": 30.2893274,
+      "lon": -97.7288438,
+      "distance_km": 2.82,
+      "address": "2906, Medical Arts Street",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Saint David's Medical Center",
+      "type": "hospital",
+      "lat": 30.2894958,
+      "lon": -97.7253308,
+      "distance_km": 3.01,
+      "address": "919, East 32nd Street, Austin, 78705",
+      "phone": "+1 512 476 7111",
+      "website": "https://stdavids.com/location/st-davids-medical-center"
+    }
+  ],
+  "38.582_-121.494_25.0": [
+    {
+      "name": "Kaiser Downtown Commons Pharmacy",
+      "type": "pharmacy",
+      "lat": 38.5822282,
+      "lon": -121.4994774,
+      "distance_km": 0.45,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "CVS Pharmacy",
+      "type": "pharmacy",
+      "lat": 38.5767636,
+      "lon": -121.484112,
+      "distance_km": 1.04,
+      "address": "1701, K Street, Sacramento, 95811",
+      "phone": "+1 916-444-9266",
+      "website": "https://www.cvs.com/store-locator/sacramento-ca-pharmacies/1707-j-street-sacramento-ca-95811/storeid=17822"
+    },
+    {
+      "name": "Sutter Medical Center, Sacramento",
+      "type": "hospital",
+      "lat": 38.5715937,
+      "lon": -121.4687625,
+      "distance_km": 2.49,
+      "address": "2825, Capitol Avenue, Sacramento, CA, 95816",
+      "phone": "+1 916 887 0000",
+      "website": "http://www.suttermedicalcenter.org/"
+    },
+    {
+      "name": "Rite Aid",
+      "type": "pharmacy",
+      "lat": 38.5818049,
+      "lon": -121.5247794,
+      "distance_km": 2.64,
+      "address": "1260, West Capitol Avenue, West Sacramento, CA, 95691",
+      "phone": null,
+      "website": "https://www.riteaid.com/locations/ca/west-sacramento/1260-west-capitol-avenue.html"
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 38.5803316,
+      "lon": -121.5253026,
+      "distance_km": 2.69,
+      "address": "1351, West Capitol Avenue, West Sacramento, CA, 95691",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Acupuncture Heaven",
+      "type": "clinic",
+      "lat": 38.5808913,
+      "lon": -121.4629476,
+      "distance_km": 2.74,
+      "address": "225, 30th Street, Sacramento, CA, 95816",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Sutter Medical Plaza",
+      "type": "clinic",
+      "lat": 38.5654363,
+      "lon": -121.4666348,
+      "distance_km": 3.01,
+      "address": "1625, Stockton Boulevard, 95816",
+      "phone": "+1-916-262-9035",
+      "website": "http://sutterhealth.org"
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "pharmacy",
+      "lat": 38.6118373,
+      "lon": -121.4962609,
+      "distance_km": 3.37,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Omic Wellness",
+      "type": "clinic",
+      "lat": 38.5515805,
+      "lon": -121.4888877,
+      "distance_km": 3.37,
+      "address": "2930, Freeport Boulevard, Sacramento, CA, 95818",
+      "phone": "+1-888-773-0339",
+      "website": "https://omicwellness.com/"
+    },
+    {
+      "name": "CVS Pharmacy",
+      "type": "pharmacy",
+      "lat": 38.6136416,
+      "lon": -121.4962169,
+      "distance_km": 3.57,
+      "address": null,
+      "phone": null,
+      "website": "https://www.cvs.com/store-locator/sacramento-ca-pharmacies/1587-w-el-camino-ave-sacramento-ca-95833/storeid=2290"
+    },
+    {
+      "name": "Mercy General Hospital",
+      "type": "hospital",
+      "lat": 38.5706169,
+      "lon": -121.452869,
+      "distance_km": 3.81,
+      "address": "4001, J Street, Sacramento, 95819",
+      "phone": "+1 916 453 4545",
+      "website": "https://www.dignityhealth.org/sacramento/locations/mercy-general-hospital"
+    },
+    {
+      "name": "Shriners Hospitals for Children \u2014 Northern California",
+      "type": "hospital",
+      "lat": 38.5529616,
+      "lon": -121.455231,
+      "distance_km": 4.66,
+      "address": "2425, Stockton Boulevard, Sacramento, 95817",
+      "phone": "+1 916 453 2000",
+      "website": "https://www.shrinershospitalsforchildren.org/sacramento"
+    },
+    {
+      "name": "Glassrock Building",
+      "type": "clinic",
+      "lat": 38.5520528,
+      "lon": -121.4553267,
+      "distance_km": 4.73,
+      "address": "2521, Stockton Blvd, Sacramento, CA, 95817",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "UC Davis Cancer Center North Building",
+      "type": "clinic",
+      "lat": 38.5542933,
+      "lon": -121.4524653,
+      "distance_km": 4.74,
+      "address": "2279, 45th Street, Sacramento, CA, 95817",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Rite Aid",
+      "type": "pharmacy",
+      "lat": 38.5666536,
+      "lon": -121.443231,
+      "distance_km": 4.75,
+      "address": null,
+      "phone": null,
+      "website": "https://www.riteaid.com/locations/ca/sacramento/4830-j-street.html"
+    },
+    {
+      "name": "UC Davis Comprehensive Cancer Center",
+      "type": "hospital",
+      "lat": 38.5540559,
+      "lon": -121.4526658,
+      "distance_km": 4.75,
+      "address": "2279, 45th Street, Sacramento, CA, 95817",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "UC Davis Comprehensive Cancer Center",
+      "type": "hospital",
+      "lat": 38.5539253,
+      "lon": -121.452636,
+      "distance_km": 4.76,
+      "address": "2279, 45th Street, Sacramento, 95817",
+      "phone": "+1 916 734 5959",
+      "website": "http://www.ucdmc.ucdavis.edu/cancer/"
+    },
+    {
+      "name": "UC Davis Cancer Center South Building",
+      "type": "clinic",
+      "lat": 38.5538675,
+      "lon": -121.4526409,
+      "distance_km": 4.76,
+      "address": "2279, 45th Street, Sacramento, CA, 95817",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Walmart Pharmacy",
+      "type": "pharmacy",
+      "lat": 38.5877976,
+      "lon": -121.5492941,
+      "distance_km": 4.82,
+      "address": null,
+      "phone": null,
+      "website": "https://www.walmart.com/store/3652-west-sacramento-ca/pharmacy"
+    },
+    {
+      "name": "CVS Pharmacy",
+      "type": "pharmacy",
+      "lat": 38.5616541,
+      "lon": -121.4446048,
+      "distance_km": 4.86,
+      "address": null,
+      "phone": null,
+      "website": "https://www.cvs.com/store-locator/sacramento-ca-pharmacies/5039-folsom-blvd-sacramento-ca-95819/storeid=3943"
+    }
+  ],
+  "43.073_-89.401_25.0": [
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 43.0723327,
+      "lon": -89.398893,
+      "distance_km": 0.21,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "UW Health 20 South Park Street Clinic North Building",
+      "type": "clinic",
+      "lat": 43.0671095,
+      "lon": -89.4016068,
+      "distance_km": 0.67,
+      "address": "20, South Park Street, Madison, WI, 53715",
+      "phone": "+1-608-287-2000",
+      "website": "https://www.uwhealth.org/locations/20-s-park-clinic-2"
+    },
+    {
+      "name": "1 South Park UW Health Clinic",
+      "type": "clinic",
+      "lat": 43.06706,
+      "lon": -89.3998294,
+      "distance_km": 0.68,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "UW Health Park Street Pharmacy",
+      "type": "pharmacy",
+      "lat": 43.0669283,
+      "lon": -89.4001088,
+      "distance_km": 0.69,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "UW Health 20 South Park Street Clinic South Building",
+      "type": "clinic",
+      "lat": 43.0667654,
+      "lon": -89.4017588,
+      "distance_km": 0.71,
+      "address": "20, South Park Street, Madison, WI, 53715",
+      "phone": "+1-608-287-2000",
+      "website": "https://www.uwhealth.org/locations/20-s-park-clinic-2"
+    },
+    {
+      "name": "UnityPoint Health - Meriter",
+      "type": "hospital",
+      "lat": 43.0659627,
+      "lon": -89.4024446,
+      "distance_km": 0.8,
+      "address": "202, South Park Street, Madison, 53715",
+      "phone": "+1 608 417 6000",
+      "website": "https://www.unitypoint.org/madison/"
+    },
+    {
+      "name": "Group Health Cooperative Capitol Clinic",
+      "type": "clinic",
+      "lat": 43.0671677,
+      "lon": -89.3941827,
+      "distance_km": 0.87,
+      "address": "675, West Washington Avenue, Madison, 53703",
+      "phone": "+1-608-257-9700",
+      "website": "https://www.ghcscw.com/"
+    },
+    {
+      "name": "CVS Pharmacy",
+      "type": "pharmacy",
+      "lat": 43.0685549,
+      "lon": -89.3923871,
+      "distance_km": 0.88,
+      "address": null,
+      "phone": null,
+      "website": "https://www.cvs.com/store-locator/madison-wi-pharmacies/2-south-bedford-st-madison-wi-53703/storeid=4930"
+    },
+    {
+      "name": "UnityPoint Health - Meriter - West Washington Clinic",
+      "type": "clinic",
+      "lat": 43.0714827,
+      "lon": -89.3880463,
+      "distance_km": 1.08,
+      "address": "345, West Washington Avenue, Madison, 53703",
+      "phone": "+1 608 417 8300",
+      "website": "https://www.unitypoint.org/madison/clinic.aspx?id=1950"
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 43.0624089,
+      "lon": -89.4010104,
+      "distance_km": 1.19,
+      "address": "432, South Park Street",
+      "phone": "+1-608-416-8501",
+      "website": null
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 43.0742673,
+      "lon": -89.3821932,
+      "distance_km": 1.55,
+      "address": "15, East Main Street, Madison, WI, 53703",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Dean & SSM St Mary's Outpatient Center",
+      "type": "clinic",
+      "lat": 43.0589664,
+      "lon": -89.4013329,
+      "distance_km": 1.57,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Saint Mary's Hospital",
+      "type": "hospital",
+      "lat": 43.0585934,
+      "lon": -89.4038178,
+      "distance_km": 1.63,
+      "address": "700, South Park Street, Madison, WI, 53715",
+      "phone": null,
+      "website": "https://www.stmarysmadison.com/Pages/homepage.aspx"
+    },
+    {
+      "name": "Vein Care Plus",
+      "type": "clinic",
+      "lat": 43.0643541,
+      "lon": -89.4184715,
+      "distance_km": 1.71,
+      "address": "Monroe Street",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "UW Health Arboretum Clinic Outpatient Pharmacy",
+      "type": "pharmacy",
+      "lat": 43.0551975,
+      "lon": -89.3979932,
+      "distance_km": 2.01,
+      "address": "1102, South Park Street",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "UW Health Arboretum Clinic",
+      "type": "clinic",
+      "lat": 43.0551172,
+      "lon": -89.3979545,
+      "distance_km": 2.02,
+      "address": "1102, South Park Street, Madison, 53715",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "SSM Health Dean Medical Group",
+      "type": "clinic",
+      "lat": 43.0539007,
+      "lon": -89.3982231,
+      "distance_km": 2.15,
+      "address": "1313, Fish Hatchery Road",
+      "phone": "+1-608-252-8000",
+      "website": null
+    },
+    {
+      "name": "PACT",
+      "type": "doctors",
+      "lat": 43.0767128,
+      "lon": -89.3750938,
+      "distance_km": 2.16,
+      "address": "600, Williamson Street, Madison, WI",
+      "phone": null,
+      "website": "https://www.dhs.wisconsin.gov/mmhi/pact.htm"
+    },
+    {
+      "name": "Vivent Health",
+      "type": "clinic",
+      "lat": 43.0769002,
+      "lon": -89.3743185,
+      "distance_km": 2.22,
+      "address": "600, Williamson Street, Madison, WI, 53703",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "William S. Middleton Memorial Veterans Hospital",
+      "type": "hospital",
+      "lat": 43.0745783,
+      "lon": -89.4313519,
+      "distance_km": 2.45,
+      "address": "2500, Overlook Terrace, Madison, WI, 53705",
+      "phone": "+1 608 256 1901",
+      "website": "https://www.madison.va.gov/"
+    }
+  ],
+  "34.746_-92.29_25.0": [
+    {
+      "name": "Arkansas Children's Hospital",
+      "type": "hospital",
+      "lat": 34.7410639,
+      "lon": -92.2928361,
+      "distance_km": 0.67,
+      "address": "1, Children's Way, Little Rock, AR, 72202",
+      "phone": null,
+      "website": "https://www.archildrens.org/"
+    },
+    {
+      "name": "Metropolitan Emergency Medical Service - Little Rock Station 8",
+      "type": "doctors",
+      "lat": 34.7565364,
+      "lon": -92.2702599,
+      "distance_km": 2.09,
+      "address": "AR",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Proton Center of Arkansas",
+      "type": "clinic",
+      "lat": 34.7483562,
+      "lon": -92.317022,
+      "distance_km": 2.51,
+      "address": "3900, West Capitol Avenue, Little Rock, AR, 72205",
+      "phone": null,
+      "website": "https://uamshealth.com/location/radiation-oncology-center/proton-center-of-arkansas"
+    },
+    {
+      "name": "Radiation Oncology Center",
+      "type": "clinic",
+      "lat": 34.748162,
+      "lon": -92.3170295,
+      "distance_km": 2.51,
+      "address": "3900, West Capitol Avenue, Little Rock, AR, 72205",
+      "phone": "+1-501-664-4568",
+      "website": "https://uamshealth.com/location/radiation-oncology-center"
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "clinic",
+      "lat": 34.7473907,
+      "lon": -92.3182298,
+      "distance_km": 2.62,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "University of Arkansas Medical Sciences Medical Center",
+      "type": "hospital",
+      "lat": 34.7481958,
+      "lon": -92.3199755,
+      "distance_km": 2.78,
+      "address": "4301, West Markham Street, Little Rock, 72205",
+      "phone": "+1 501 686 7000",
+      "website": "https://uamshealth.com/"
+    },
+    {
+      "name": "Arkansas State Hospital",
+      "type": "hospital",
+      "lat": 34.7500503,
+      "lon": -92.3240986,
+      "distance_km": 3.18,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Eugene J. Towbin Healthcare Center",
+      "type": "hospital",
+      "lat": 34.7767232,
+      "lon": -92.2961097,
+      "distance_km": 3.41,
+      "address": "2200, Fort Roots Drive, North Little Rock, 72114",
+      "phone": "+1 501 257 1000",
+      "website": "https://www.littlerock.va.gov/"
+    },
+    {
+      "name": "Deer Eye Clinic",
+      "type": "doctors",
+      "lat": 34.7522026,
+      "lon": -92.3292685,
+      "distance_km": 3.68,
+      "address": "West Markham Street, Little Rock, AR, 72205",
+      "phone": null,
+      "website": "http://www.deereyeclinic.com/"
+    },
+    {
+      "name": "CHI St. Vincent Heart Clinic",
+      "type": "clinic",
+      "lat": 34.7408543,
+      "lon": -92.3326754,
+      "distance_km": 3.99,
+      "address": "5315, West 12th Street, Little Rock, AR, 72204",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Oak Street Health Oak Forest Primary Care Clinic",
+      "type": "doctors",
+      "lat": 34.7414762,
+      "lon": -92.3350123,
+      "distance_km": 4.19,
+      "address": "5500, West 12th Street, Little Rock, AR, 72204",
+      "phone": "+1-501-904-9049",
+      "website": null
+    },
+    {
+      "name": "CHI St. Vincent Infirmary",
+      "type": "hospital",
+      "lat": 34.7503415,
+      "lon": -92.3386843,
+      "distance_km": 4.5,
+      "address": "2, Saint Vincent Circle, Little Rock, AR, 72205",
+      "phone": "+1 501 552 3000",
+      "website": "https://www.chistvincent.com/Hospitals/st-vincent-infirmary"
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "hospital",
+      "lat": 34.7439777,
+      "lon": -92.3387103,
+      "distance_km": 4.5,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "CHI St. Vincent Infirmary",
+      "type": "hospital",
+      "lat": 34.7503293,
+      "lon": -92.3393455,
+      "distance_km": 4.56,
+      "address": "2, Saint Vincent Circle, Little Rock, AR, 72205",
+      "phone": "+15015523000",
+      "website": "https://www.chistvincent.com/hospitals-locations/chi-st-vincent-infirmary?utm_source=LocalSearch&utm_medium=Facility&utm_campaign=CHIStVincent&utm_term=CHISt.VincentInfirmary&y_source=1_MTUxMTUxNTQtNzE1LWxvY2F0aW9uLndlYnNpdGU%3D"
+    },
+    {
+      "name": "Little Rock Walk-in Clinic",
+      "type": "clinic",
+      "lat": 34.7585185,
+      "lon": -92.341324,
+      "distance_km": 4.91,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Baptist Health Urgent Care - Little Rock",
+      "type": "clinic",
+      "lat": 34.7681686,
+      "lon": -92.3509613,
+      "distance_km": 6.1,
+      "address": "6805, Cantrell Road, Little Rock, AR, 72207",
+      "phone": "+15012607992",
+      "website": "https://www.urgentteam.com/locations/baptist-health-urgent-care-little-rock-ar/"
+    },
+    {
+      "name": "Metropolitan Emergency Medical Service - Little Rock Station 7",
+      "type": "doctors",
+      "lat": 34.8073827,
+      "lon": -92.291743,
+      "distance_km": 6.77,
+      "address": "AR",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Metropolitan Emergency Medical Service - Little Rock Station 9",
+      "type": "doctors",
+      "lat": 34.8011813,
+      "lon": -92.2544529,
+      "distance_km": 6.88,
+      "address": "AR",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Express Rx on Cantrell - Pharmacy and Compounding",
+      "type": "pharmacy",
+      "lat": 34.7727603,
+      "lon": -92.3589747,
+      "distance_km": 6.98,
+      "address": "7612, Cantrell Road, Little Rock, AR, 72227",
+      "phone": "+15012270587",
+      "website": "https://expressrx.net/"
+    },
+    {
+      "name": "Central Arkansas Radiation Therapy Institute",
+      "type": "clinic",
+      "lat": 34.7434573,
+      "lon": -92.367823,
+      "distance_km": 7.16,
+      "address": "8901, CARTI Way, Little Rock, AR, 72205",
+      "phone": "+1-501-906-3000",
+      "website": "https://www.carti.com/"
+    }
+  ],
+  "35.687_-105.938_25.0": [
+    {
+      "name": "UltiMed",
+      "type": "clinic",
+      "lat": 35.6874663,
+      "lon": -105.9335227,
+      "distance_km": 0.39,
+      "address": "707, Paseo de Peralta",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Nambe Drugs",
+      "type": "pharmacy",
+      "lat": 35.6813097,
+      "lon": -105.937521,
+      "distance_km": 0.63,
+      "address": "501, Old Santa Fe Trail",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Market Street Pharmacy",
+      "type": "pharmacy",
+      "lat": 35.6941264,
+      "lon": -105.9512961,
+      "distance_km": 1.45,
+      "address": "600, North Guadalupe Street, Santa Fe, NM, 87501",
+      "phone": null,
+      "website": "https://local.pharmacy.marketstreetunited.com/nm/santa-fe/600-n-guadalupe-st.html"
+    },
+    {
+      "name": "Christus St. Vincent De Vargas Health Center",
+      "type": "doctors",
+      "lat": 35.6956505,
+      "lon": -105.9518182,
+      "distance_km": 1.59,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Railyard Urgent Care",
+      "type": "clinic",
+      "lat": 35.6797238,
+      "lon": -105.9539346,
+      "distance_km": 1.67,
+      "address": "South Saint Francis Drive, Santa Fe, NM",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Southwest Care Alameda",
+      "type": "doctors",
+      "lat": 35.689572,
+      "lon": -105.9577006,
+      "distance_km": 1.82,
+      "address": "901, West Alameda Street, Santa Fe, NM, 87501",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "MinuteClinic",
+      "type": "doctors",
+      "lat": 35.673362,
+      "lon": -105.9497369,
+      "distance_km": 1.86,
+      "address": "511, West Cordova Road, Santa Fe, NM, 87501",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "CVS Pharmacy",
+      "type": "pharmacy",
+      "lat": 35.6732692,
+      "lon": -105.9499405,
+      "distance_km": 1.88,
+      "address": "511, West Cordova Road, Santa Fe, NM, 87501",
+      "phone": null,
+      "website": "https://www.cvs.com/store-locator/santa-fe-nm-pharmacies/511-w-cordova-rd-santa-fe-nm-87505/storeid=9263"
+    },
+    {
+      "name": "La Familia Northside",
+      "type": "doctors",
+      "lat": 35.6867885,
+      "lon": -105.9605439,
+      "distance_km": 2.05,
+      "address": "Alto Street, Santa Fe, NM",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Jaime Cobb, D.C., D.O.M.",
+      "type": "doctors",
+      "lat": 35.680829,
+      "lon": -105.959787,
+      "distance_km": 2.1,
+      "address": "1214, Hickox Street, Santa Fe, NM, 87505",
+      "phone": "+1 505 9860887",
+      "website": null
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "clinic",
+      "lat": 35.6731964,
+      "lon": -105.95501,
+      "distance_km": 2.18,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Sunflower Mobile and Medical Clinic",
+      "type": "clinic",
+      "lat": 35.6651001,
+      "lon": -105.955899,
+      "distance_km": 2.93,
+      "address": "1533, South Saint Francis Drive, Santa Fe, NM, 87505",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Santa Fe Health Services",
+      "type": "clinic",
+      "lat": 35.6643327,
+      "lon": -105.955893,
+      "distance_km": 3.0,
+      "address": "1549, South Saint Francis Drive, Santa Fe, 87505",
+      "phone": "+1-505-820-9970",
+      "website": null
+    },
+    {
+      "name": "Southwest Ear Nose and Throat",
+      "type": "doctors",
+      "lat": 35.6612571,
+      "lon": -105.9481447,
+      "distance_km": 3.01,
+      "address": "Hospital Drive, Santa Fe, NM, 87505",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Saint Francis Health Center",
+      "type": "clinic",
+      "lat": 35.6649509,
+      "lon": -105.9572043,
+      "distance_km": 3.01,
+      "address": "1494, South Saint Francis Drive, Santa Fe, NM, 87505",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Santa Fe Imaging",
+      "type": "doctors",
+      "lat": 35.6613802,
+      "lon": -105.9492895,
+      "distance_km": 3.03,
+      "address": "1640, Hospital Drive, Santa Fe, NM, 87505",
+      "phone": null,
+      "website": "https://santafeimaging.com/"
+    },
+    {
+      "name": "Mnemosyne",
+      "type": "clinic",
+      "lat": 35.667219,
+      "lon": -105.9142904,
+      "distance_km": 3.06,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Southwest Center for Osteopathic Medicine",
+      "type": "clinic",
+      "lat": 35.6644945,
+      "lon": -105.9576109,
+      "distance_km": 3.08,
+      "address": "1482, South Saint Francis Drive, Santa Fe, NM, 87505",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Mountain Sage",
+      "type": "clinic",
+      "lat": 35.6592862,
+      "lon": -105.9402874,
+      "distance_km": 3.09,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Internal Medical Specialists",
+      "type": "doctors",
+      "lat": 35.6607211,
+      "lon": -105.9489122,
+      "distance_km": 3.09,
+      "address": "1650, Hospital Drive",
+      "phone": null,
+      "website": null
+    }
+  ],
+  "39.164_-119.767_25.0": [
+    {
+      "name": "Dahls Pharmacy",
+      "type": "pharmacy",
+      "lat": 39.1701657,
+      "lon": -119.7675649,
+      "distance_km": 0.71,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Carson Tahoe Specialty Medical Center",
+      "type": "hospital",
+      "lat": 39.1708699,
+      "lon": -119.771507,
+      "distance_km": 0.86,
+      "address": "775, Fleischmann Way, Carson City, NV, 89703",
+      "phone": "+1 775 445 7795",
+      "website": "https://www.carsontahoe.com/specialty-medical-center"
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "doctors",
+      "lat": 39.170992,
+      "lon": -119.7732055,
+      "distance_km": 0.94,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "doctors",
+      "lat": 39.171196,
+      "lon": -119.7737945,
+      "distance_km": 0.99,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "CVS Pharmacy",
+      "type": "pharmacy",
+      "lat": 39.1786887,
+      "lon": -119.767572,
+      "distance_km": 1.66,
+      "address": null,
+      "phone": null,
+      "website": "https://www.cvs.com/store-locator/carson-city-nv-pharmacies/1980-n-carson-st-carson-city-nv-89701/storeid=9842"
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "pharmacy",
+      "lat": 39.173834,
+      "lon": -119.751395,
+      "distance_km": 1.77,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Cash Clinical",
+      "type": "clinic",
+      "lat": 39.1463937,
+      "lon": -119.768697,
+      "distance_km": 1.94,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Renown Health",
+      "type": "clinic",
+      "lat": 39.1460707,
+      "lon": -119.7680797,
+      "distance_km": 1.97,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Sierra Nevada Nephrology",
+      "type": "clinic",
+      "lat": 39.1453937,
+      "lon": -119.7691365,
+      "distance_km": 2.05,
+      "address": "2340, South Carson Street, Carson City, NV, 89703",
+      "phone": null,
+      "website": "https://www.nevadakidney.com"
+    },
+    {
+      "name": "Eagle Medical Center",
+      "type": "hospital",
+      "lat": 39.1852876,
+      "lon": -119.7711226,
+      "distance_km": 2.41,
+      "address": "2874, N Carson St, Carson City, NV, 89706",
+      "phone": "+1-775-445-7170",
+      "website": "https://www.carsontahoe.com/eagle_medical_center.html"
+    },
+    {
+      "name": "Dialysis Clinic",
+      "type": "clinic",
+      "lat": 39.1871881,
+      "lon": -119.759268,
+      "distance_km": 2.69,
+      "address": "778, Basque Way, Carson City, NV, 89706",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Liberty Dialysis",
+      "type": "clinic",
+      "lat": 39.1263947,
+      "lon": -119.772455,
+      "distance_km": 4.18,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Carson Tahoe Regional Medical Center",
+      "type": "hospital",
+      "lat": 39.2011933,
+      "lon": -119.7846537,
+      "distance_km": 4.42,
+      "address": "1600, Medical Parkway, Carson City, NV, 89703",
+      "phone": "+1 775 445 8000",
+      "website": "https://www.carsontahoe.com/regional-medical-center"
+    },
+    {
+      "name": "Sierra Nevada Ear Nose & Throat",
+      "type": "clinic",
+      "lat": 39.2007531,
+      "lon": -119.7871468,
+      "distance_km": 4.45,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Carson-Tahoe Regional Medical Center",
+      "type": "hospital",
+      "lat": 39.2020228,
+      "lon": -119.7839901,
+      "distance_km": 4.48,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Walmart Pharmacy",
+      "type": "pharmacy",
+      "lat": 39.1111753,
+      "lon": -119.7780193,
+      "distance_km": 5.92,
+      "address": null,
+      "phone": null,
+      "website": "https://www.walmart.com/store/1648-carson-city-nv/pharmacy"
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "pharmacy",
+      "lat": 39.2508575,
+      "lon": -119.949759,
+      "distance_km": 18.45,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Incline Village Urgent Care & Family Practice",
+      "type": "doctors",
+      "lat": 39.2506849,
+      "lon": -119.9503691,
+      "distance_km": 18.49,
+      "address": "930, Tahoe Boulevard, Incline Village, NV, 89451",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Incline Village Community Hospital",
+      "type": "hospital",
+      "lat": 39.2515556,
+      "lon": -119.9542266,
+      "distance_km": 18.82,
+      "address": "880, Alder Avenue, Incline Village, NV, 89451",
+      "phone": "+1 775 833 4100",
+      "website": "https://www.tfhd.com/ivch"
+    },
+    {
+      "name": "Carson Tahoe Medical Group",
+      "type": "clinic",
+      "lat": 39.2689251,
+      "lon": -119.5748293,
+      "distance_km": 20.29,
+      "address": "Dayton, NV",
+      "phone": null,
+      "website": null
+    }
+  ],
+  "40.814_-96.703_25.0": [
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 40.813426,
+      "lon": -96.7023974,
+      "distance_km": 0.03,
+      "address": "1301, O Street, Lincoln, NE, 68508",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 40.821561,
+      "lon": -96.683096,
+      "distance_km": 1.86,
+      "address": "815, North 27th Street, Lincoln, NE, 68503",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Heartland Urgent Care",
+      "type": "clinic",
+      "lat": 40.8039994,
+      "lon": -96.682861,
+      "distance_km": 1.97,
+      "address": "965, South 27th Street, Lincoln, NE, 68510",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Centerpointe - Mental/Social Health Service",
+      "type": "hospital",
+      "lat": 40.7907213,
+      "lon": -96.704903,
+      "distance_km": 2.55,
+      "address": "2202, South 11th Street, 68502",
+      "phone": "+1-402-475-5161",
+      "website": "https://www.centerpointe.org/"
+    },
+    {
+      "name": "Bryan LGH Medical Center West",
+      "type": "hospital",
+      "lat": 40.7898764,
+      "lon": -96.6985609,
+      "distance_km": 2.66,
+      "address": "2300, South 16th Street, Lincoln, NE, 68502",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Community Mental Health Center",
+      "type": "doctors",
+      "lat": 40.7888999,
+      "lon": -96.6971613,
+      "distance_km": 2.78,
+      "address": "NE",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Lincoln Pharmacy",
+      "type": "pharmacy",
+      "lat": 40.7992387,
+      "lon": -96.672606,
+      "distance_km": 2.99,
+      "address": "3306, A Street, Lincoln, NE, 68510",
+      "phone": "+1 402 817 7978",
+      "website": "https://www.lincoln-rx.com/"
+    },
+    {
+      "name": "Bluestem Health - Kreshel Clinic",
+      "type": "doctors",
+      "lat": 40.8433108,
+      "lon": -96.7008064,
+      "distance_km": 3.31,
+      "address": "3100, North 14th Street, Lincoln, NE, 68521",
+      "phone": "+1-402-477-6600",
+      "website": "https://www.bluestemlincoln.com/clinic/kreshel-clinic/"
+    },
+    {
+      "name": "DaVita Capital City Dialysis",
+      "type": "clinic",
+      "lat": 40.8159171,
+      "lon": -96.6566564,
+      "distance_km": 3.87,
+      "address": "307, North 46th Street, Lincoln, NE, 68503",
+      "phone": "+1-800-424-6589",
+      "website": "https://davita.com/locations/ne/lincoln/307-n-46th-st--1602/"
+    },
+    {
+      "name": "Gastroenterology Specialties P.C.",
+      "type": "doctors",
+      "lat": 40.8168253,
+      "lon": -96.6567171,
+      "distance_km": 3.88,
+      "address": "4545, R Street, Lincoln, NE, 68503",
+      "phone": "+1-402-465-4545",
+      "website": null
+    },
+    {
+      "name": "Lincoln Endoscopy Center LLC.",
+      "type": "doctors",
+      "lat": 40.8166123,
+      "lon": -96.6567159,
+      "distance_km": 3.88,
+      "address": "4545, R Street, Lincoln, NE, 68503",
+      "phone": "+1-402-465-4545",
+      "website": null
+    },
+    {
+      "name": "ArchWell Health",
+      "type": "clinic",
+      "lat": 40.8144114,
+      "lon": -96.6553814,
+      "distance_km": 3.97,
+      "address": "233, North 48th Street, Lincoln, NE, 68504",
+      "phone": "+1-402-893-8066",
+      "website": "https://archwellhealth.com/locations/lincoln/?e-414955-m-0[params][lat]=40.809193&e-414955-m-0[params][lng]=-96.701189&e-414955-m-0[params][radius]=28&e-414955-m-0[params][page]=1&e-414955-m-0[params][per_page]=500"
+    },
+    {
+      "name": "Prairie View Hematology Clinic",
+      "type": "doctors",
+      "lat": 40.7927142,
+      "lon": -96.6637928,
+      "distance_km": 4.01,
+      "address": "NE",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Lincoln Magnetic Scanning Services",
+      "type": "hospital",
+      "lat": 40.8038899,
+      "lon": -96.6555706,
+      "distance_km": 4.1,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Joshua Collingsworth Center",
+      "type": "clinic",
+      "lat": 40.8040994,
+      "lon": -96.6545519,
+      "distance_km": 4.18,
+      "address": "4700, Valley Road, Lincoln, NE, 68510",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 40.8127369,
+      "lon": -96.6528443,
+      "distance_km": 4.19,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Heartland Urgent Care",
+      "type": "clinic",
+      "lat": 40.8000046,
+      "lon": -96.6508967,
+      "distance_km": 4.61,
+      "address": "1265, South Cotner Boulevard, Lincoln, NE, 68510",
+      "phone": "+1 402 242 6500",
+      "website": null
+    },
+    {
+      "name": "Ambassador Lincoln Center",
+      "type": "hospital",
+      "lat": 40.7887098,
+      "lon": -96.6577997,
+      "distance_km": 4.68,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Mosier-Timperley Chiropractic Clinic",
+      "type": "doctors",
+      "lat": 40.788194,
+      "lon": -96.657973,
+      "distance_km": 4.7,
+      "address": "NE",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Lincoln Crisis Pregnancy Center",
+      "type": "doctors",
+      "lat": 40.8129653,
+      "lon": -96.6467549,
+      "distance_km": 4.7,
+      "address": "111, Piazza Terrace, Lincoln, NE, 68510",
+      "phone": null,
+      "website": null
+    }
+  ],
+  "41.14_-104.82_25.0": [
+    {
+      "name": "Cheyenne Regional Medical Center",
+      "type": "hospital",
+      "lat": 41.1404066,
+      "lon": -104.8160309,
+      "distance_km": 0.35,
+      "address": "214, East 23rd Street, Cheyenne, WY, 82001",
+      "phone": "+1-307-634-2273",
+      "website": "https://www.cheyenneregional.org/"
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "clinic",
+      "lat": 41.1417223,
+      "lon": -104.8160915,
+      "distance_km": 0.39,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Cheyenne Cardiology",
+      "type": "hospital",
+      "lat": 41.1405788,
+      "lon": -104.815424,
+      "distance_km": 0.41,
+      "address": "2301, House Avenue, Cheyenne, 82001",
+      "phone": "+1-307-637-1600",
+      "website": "https://www.cheyenneregional.org/"
+    },
+    {
+      "name": "Stiches Urgent Care",
+      "type": "doctors",
+      "lat": 41.1365823,
+      "lon": -104.8161594,
+      "distance_km": 0.51,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Peak Wellness Center for Youth & Family",
+      "type": "clinic",
+      "lat": 41.1431081,
+      "lon": -104.8271934,
+      "distance_km": 0.68,
+      "address": "510, West 29th Street, Cheyenne, WY, 82001",
+      "phone": "+1 307 632 9352",
+      "website": "https://www.peakwellnesscenter.org/"
+    },
+    {
+      "name": "Cheyenne Eye Clinic",
+      "type": "doctors",
+      "lat": 41.1422372,
+      "lon": -104.8024778,
+      "distance_km": 1.5,
+      "address": "1300, East 20th Street, Cheyenne, WY, 82001",
+      "phone": "+1 307 655 7540",
+      "website": "http://cheyenneeyeclinic.com/e"
+    },
+    {
+      "name": "Cheyenne Eye Surgery",
+      "type": "doctors",
+      "lat": 41.1422308,
+      "lon": -104.802391,
+      "distance_km": 1.51,
+      "address": null,
+      "phone": "+1-307-632-2020",
+      "website": "http://cheyenneeyesurgery.com/"
+    },
+    {
+      "name": "City County Health",
+      "type": "clinic",
+      "lat": 41.1198717,
+      "lon": -104.8079092,
+      "distance_km": 2.46,
+      "address": "100, Central Avenue, Cheyenne, WY, 82001",
+      "phone": "+1 307 633 4000",
+      "website": "https://www.cheyennecity.org/index.aspx?NID=422"
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 41.1595948,
+      "lon": -104.8054773,
+      "distance_km": 2.5,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Fresenius Kidney Care",
+      "type": "clinic",
+      "lat": 41.158402,
+      "lon": -104.798703,
+      "distance_km": 2.73,
+      "address": "1739, Meadowland Drive, Cheyenne, 82001",
+      "phone": "+1-307-632-6457",
+      "website": "https://www.freseniuskidneycare.com/dialysis-centers/wyoming/cheyenne/1739-meadowland-drive-82009/4147"
+    },
+    {
+      "name": "Cheyenne Medical Specialists",
+      "type": "hospital",
+      "lat": 41.1651353,
+      "lon": -104.8101214,
+      "distance_km": 2.92,
+      "address": "5050, Powderhouse Road, Cheyenne, WY, 82009",
+      "phone": "+1-307-634-1311",
+      "website": "http://www.cmsmed.com"
+    },
+    {
+      "name": "UCHealth Neurology Clinic",
+      "type": "doctors",
+      "lat": 41.1651907,
+      "lon": -104.8101024,
+      "distance_km": 2.93,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "CVS Pharmacy",
+      "type": "pharmacy",
+      "lat": 41.1618528,
+      "lon": -104.8005741,
+      "distance_km": 2.93,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Cheyenne Consultants in Surgery",
+      "type": "clinic",
+      "lat": 41.1661865,
+      "lon": -104.8281842,
+      "distance_km": 2.99,
+      "address": "5201, Yellowstone Road, Cheyenne, WY, 82009",
+      "phone": "+1 307 632 1114",
+      "website": "https://www.cheyenneregional.org/location/consultants-in-surgery/"
+    },
+    {
+      "name": "Cheyenne Veterans Affairs Medical Center",
+      "type": "hospital",
+      "lat": 41.1480816,
+      "lon": -104.786143,
+      "distance_km": 2.99,
+      "address": "2360, East Pershing Boulevard, Cheyenne, WY, 82001",
+      "phone": "+1 307 778 7550",
+      "website": "https://www.cheyenne.va.gov/"
+    },
+    {
+      "name": "Behavioral Health",
+      "type": "doctors",
+      "lat": 41.142554,
+      "lon": -104.7844743,
+      "distance_km": 3.01,
+      "address": null,
+      "phone": "+1-307-633-7370",
+      "website": "https://cheyenneregional.org/service-areas/behavioral-health/"
+    },
+    {
+      "name": "Cheyenne VA Medical Center",
+      "type": "hospital",
+      "lat": 41.1480491,
+      "lon": -104.7856833,
+      "distance_km": 3.03,
+      "address": "2360, East Pershing Blvd, Cheyenne, WY, 82001",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Cheyenne Regional Medical Center East",
+      "type": "hospital",
+      "lat": 41.142954,
+      "lon": -104.7840801,
+      "distance_km": 3.04,
+      "address": "2600, East 18th Street, Cheyenne, WY, 82001",
+      "phone": "+1 307 634 2273",
+      "website": "https://cheyenneregional.org/sites/cheyenne-regional-medical-center-east-campus/"
+    },
+    {
+      "name": "Smart Sports Medicine",
+      "type": "clinic",
+      "lat": 41.1681638,
+      "lon": -104.8266746,
+      "distance_km": 3.18,
+      "address": "5307, Yellowstone Road, Cheyenne, WY, 82009",
+      "phone": "+1 307 632 7677",
+      "website": "https://smartsportsmed.com/"
+    },
+    {
+      "name": "NextCare Urgent Care",
+      "type": "doctors",
+      "lat": 41.1598928,
+      "lon": -104.7925176,
+      "distance_km": 3.2,
+      "address": "2030, Blue Grass Circle, Cheyenne, WY, 82009",
+      "phone": "+1-307-635-3500",
+      "website": "http://www.healthreachwyo.com"
+    }
+  ],
+  "39.047_-95.675_25.0": [
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 39.0472738,
+      "lon": -95.6828412,
+      "distance_km": 0.66,
+      "address": "1001, Southwest Topeka Boulevard, Topeka, KS, 66612",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Breakthrough House",
+      "type": "doctors",
+      "lat": 39.0531431,
+      "lon": -95.6795309,
+      "distance_km": 0.75,
+      "address": "603, Southwest Topeka Boulevard, Topeka, KS, 66603",
+      "phone": null,
+      "website": "https://www.breakthroughhouse.org/"
+    },
+    {
+      "name": "Hancock Chiropractic",
+      "type": "doctors",
+      "lat": 39.0584257,
+      "lon": -95.6762749,
+      "distance_km": 1.24,
+      "address": "206, Southwest Topeka Boulevard, Topeka, KS, 66603",
+      "phone": "+1 785 357-0375",
+      "website": "http://www.hancockchiropractictopekaks.com/"
+    },
+    {
+      "name": "Washburn Surgery Center",
+      "type": "doctors",
+      "lat": 39.051724,
+      "lon": -95.694909,
+      "distance_km": 1.77,
+      "address": "Topeka, KS, 66606",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "GraceMed Capitol Family Clinic",
+      "type": "clinic",
+      "lat": 39.0447615,
+      "lon": -95.6961665,
+      "distance_km": 1.83,
+      "address": "1400, Southwest Huntoon Street, Topeka, KS, 66603",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "The Kansas Rehabilitation Hospital",
+      "type": "hospital",
+      "lat": 39.0548644,
+      "lon": -95.6947587,
+      "distance_km": 1.89,
+      "address": "1504, Southwest 8th Avenue, Topeka, KS, 66606",
+      "phone": "+1 785 235 6600",
+      "website": "http://www.kansasrehabhospital.com/"
+    },
+    {
+      "name": "Stormont Vail Health",
+      "type": "hospital",
+      "lat": 39.0527126,
+      "lon": -95.6960568,
+      "distance_km": 1.9,
+      "address": "1500, Southwest 10th Avenue, Topeka, KS, 66606",
+      "phone": "+1 785 354 6000",
+      "website": "https://www.stormontvail.org/"
+    },
+    {
+      "name": "St. Francis Health Center",
+      "type": "hospital",
+      "lat": 39.0566839,
+      "lon": -95.6960599,
+      "distance_km": 2.08,
+      "address": "1700, Southwest 7th Street, Topeka, KS, 66606",
+      "phone": "+1 785 295 8000",
+      "website": "http://www.stfrancistopeka.org/"
+    },
+    {
+      "name": "Stormont Vail MRI Center",
+      "type": "doctors",
+      "lat": 39.0552668,
+      "lon": -95.6982641,
+      "distance_km": 2.18,
+      "address": "731, Southwest Mulvane Street, Topeka, KS, 66606",
+      "phone": "+1 785 354 5545",
+      "website": "https://www.stormontvail.org/stormont-vail-MRI-center-of-kansas"
+    },
+    {
+      "name": "American Medical Exams",
+      "type": "doctors",
+      "lat": 39.0685129,
+      "lon": -95.6710698,
+      "distance_km": 2.39,
+      "address": "837, Northwest Harrison Street, Topeka, KS, 66608",
+      "phone": null,
+      "website": "https://americanmedicalexams.com/"
+    },
+    {
+      "name": "Washburn University Petro Allied Health Center",
+      "type": "doctors",
+      "lat": 39.0341831,
+      "lon": -95.6990072,
+      "distance_km": 2.52,
+      "address": "Topeka, KS",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Kansas Medical Clinic",
+      "type": "doctors",
+      "lat": 39.0590263,
+      "lon": -95.7022997,
+      "distance_km": 2.68,
+      "address": "2200, Southwest 6th Avenue, Topeka, KS, 66606",
+      "phone": "+1 785 354 8518",
+      "website": "https://www.kmcpa.com/"
+    },
+    {
+      "name": "Woodland Health Center Nursing Home",
+      "type": "doctors",
+      "lat": 39.0479509,
+      "lon": -95.6390046,
+      "distance_km": 3.13,
+      "address": "440, Southeast Woodland Avenue, Topeka, KS, 66607",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Pediatric Associates of Topeka",
+      "type": "doctors",
+      "lat": 39.0589012,
+      "lon": -95.7186968,
+      "distance_km": 3.97,
+      "address": "3500, Southwest 6th Avenue, Topeka, KS, 66606",
+      "phone": null,
+      "website": "https://www.pediatricstopeka.com/"
+    },
+    {
+      "name": "Cotton O'Neil Diabetes and Endocrinology Center",
+      "type": "clinic",
+      "lat": 39.0592511,
+      "lon": -95.7199023,
+      "distance_km": 4.08,
+      "address": "3520, Southwest 6th Avenue, Topeka, KS, 66606",
+      "phone": "+1 785 368 0445",
+      "website": "https://www.stormontvail.org/location/cotton-oneil-diabetes-endocrinology-center/"
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 39.0145932,
+      "lon": -95.6527106,
+      "distance_km": 4.12,
+      "address": "2901, Southeast California Avenue, Topeka, KS, 66605",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Kansas Neurological Institute",
+      "type": "hospital",
+      "lat": 39.0269958,
+      "lon": -95.7151612,
+      "distance_km": 4.12,
+      "address": "3107, Southwest 21st Street, Topeka, KS, 66604",
+      "phone": "+1 785 296 5389",
+      "website": "https://www.kdads.ks.gov/state-hospitals-and-institutions/kansas-neurological-institute"
+    },
+    {
+      "name": "Stormont Vail Behavioral Health Center",
+      "type": "hospital",
+      "lat": 39.0575942,
+      "lon": -95.7231661,
+      "distance_km": 4.3,
+      "address": null,
+      "phone": "+1 785 270 4600",
+      "website": "https://www.stormontvail.org/location/stormont-vail-behavioral-health-center/"
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 39.0503588,
+      "lon": -95.7255882,
+      "distance_km": 4.36,
+      "address": "1001, Southwest Gage Boulevard, Topeka, KS, 66604",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 39.0883073,
+      "lon": -95.6655248,
+      "distance_km": 4.64,
+      "address": "2101, Northwest Topeka Boulevard, Topeka, KS, 66608",
+      "phone": null,
+      "website": null
+    }
+  ],
+  "30.451_-91.187_25.0": [
+    {
+      "name": "Basic Nutrition",
+      "type": "doctors",
+      "lat": 30.4452175,
+      "lon": -91.1745446,
+      "distance_km": 1.39,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Steven's Pharmacy",
+      "type": "pharmacy",
+      "lat": 30.4483578,
+      "lon": -91.2095787,
+      "distance_km": 2.18,
+      "address": "520, South Alexander Avenue, Port Allen, LA, 70767",
+      "phone": null,
+      "website": "https://www.mygnp.com/pharmacies/stevens-pharmacy-port-allen-la-70767/"
+    },
+    {
+      "name": "Patient Plus",
+      "type": "clinic",
+      "lat": 30.4498562,
+      "lon": -91.1594882,
+      "distance_km": 2.65,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "clinic",
+      "lat": 30.4506316,
+      "lon": -91.156907,
+      "distance_km": 2.9,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Care South",
+      "type": "clinic",
+      "lat": 30.4499007,
+      "lon": -91.15632,
+      "distance_km": 2.96,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "clinic",
+      "lat": 30.4497312,
+      "lon": -91.1563124,
+      "distance_km": 2.96,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Care South",
+      "type": "doctors",
+      "lat": 30.4501308,
+      "lon": -91.1556972,
+      "distance_km": 3.01,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Baton Rouge General Medical Center",
+      "type": "hospital",
+      "lat": 30.4493285,
+      "lon": -91.1529568,
+      "distance_km": 3.28,
+      "address": "3600, Florida Boulevard, Baton Rouge, 70806",
+      "phone": "+1 225 387 7000",
+      "website": "https://www.brgeneral.org/"
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 30.4437624,
+      "lon": -91.1533201,
+      "distance_km": 3.35,
+      "address": "3550, Government Street, Baton Rouge, LA, 70806",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Planned Parenthood",
+      "type": "clinic",
+      "lat": 30.4445829,
+      "lon": -91.1501601,
+      "distance_km": 3.62,
+      "address": "3825, Government Street, Baton Rouge, 70806",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Student Health Center (C&L Infirmary)",
+      "type": "clinic",
+      "lat": 30.4169459,
+      "lon": -91.1794546,
+      "distance_km": 3.91,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Seaside Health System",
+      "type": "hospital",
+      "lat": 30.4496451,
+      "lon": -91.1449121,
+      "distance_km": 4.05,
+      "address": "4363, Convention Street, Baton Rouge, LA, 70806",
+      "phone": "+1 225 522 4076",
+      "website": "https://www.seasidehc.com"
+    },
+    {
+      "name": "ExpressCare Urgent Care Clinic",
+      "type": "clinic",
+      "lat": 30.4131261,
+      "lon": -91.187291,
+      "distance_km": 4.27,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "HEALTHrem\u00e8de",
+      "type": "clinic",
+      "lat": 30.4231182,
+      "lon": -91.1555812,
+      "distance_km": 4.37,
+      "address": "3235, Perkins Road",
+      "phone": "+1-225-387-3030",
+      "website": "https://healthremede.com/"
+    },
+    {
+      "name": "LSU Health Baton Rouge MidCity Clinic",
+      "type": "clinic",
+      "lat": 30.4614067,
+      "lon": -91.1403882,
+      "distance_km": 4.61,
+      "address": "1401, North Foster Drive, Baton Rouge, 70806",
+      "phone": "+1 225 358 4853",
+      "website": "https://ololrmc.com/services/lsu-health-baton-rouge/clinic-locations"
+    },
+    {
+      "name": "Albertsons Pharmacy",
+      "type": "pharmacy",
+      "lat": 30.4216886,
+      "lon": -91.1413959,
+      "distance_km": 5.49,
+      "address": "2950, College Drive",
+      "phone": null,
+      "website": "https://local.pharmacy.albertsons.com/la/baton-rouge/2950-college-dr.html"
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 30.4174312,
+      "lon": -91.1433664,
+      "distance_km": 5.65,
+      "address": "4485, Perkins Road, Baton Rouge, LA, 70808",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "clinic",
+      "lat": 30.4164139,
+      "lon": -91.143739,
+      "distance_km": 5.7,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Lake Urgent Care",
+      "type": "clinic",
+      "lat": 30.3947059,
+      "lon": -91.1595713,
+      "distance_km": 6.84,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Patient Plus",
+      "type": "clinic",
+      "lat": 30.4342269,
+      "lon": -91.112354,
+      "distance_km": 7.42,
+      "address": "7353, Jefferson Highway, Baton Rouge, LA, 70806",
+      "phone": "+1-225-442-0500",
+      "website": "https://patientplusuc.com/locations/bocage"
+    }
+  ],
+  "30.438_-84.281_25.0": [
+    {
+      "name": "TLC Chiropractic",
+      "type": "doctors",
+      "lat": 30.4443776,
+      "lon": -84.2773914,
+      "distance_km": 0.75,
+      "address": "487, East Tennessee Street, Tallahassee, FL, 32301",
+      "phone": null,
+      "website": "https://www.tlcchiroonline.com/"
+    },
+    {
+      "name": "Bond Community Health Center",
+      "type": "doctors",
+      "lat": 30.4252195,
+      "lon": -84.2788188,
+      "distance_km": 1.47,
+      "address": "1720, South Gadsden Street, Tallahassee, FL, 32301",
+      "phone": null,
+      "website": "https://www.bondchc.com/"
+    },
+    {
+      "name": "Patients First",
+      "type": "doctors",
+      "lat": 30.4383115,
+      "lon": -84.2649259,
+      "distance_km": 1.51,
+      "address": "1160, Apalachee Parkway, Tallahassee, FL, 32301",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 30.4380759,
+      "lon": -84.2624156,
+      "distance_km": 1.75,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Capital Health Plan",
+      "type": "doctors",
+      "lat": 30.4390784,
+      "lon": -84.2595677,
+      "distance_km": 2.03,
+      "address": "1491, Governors Square Boulevard, Tallahassee, FL, 32301",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Stewart's Pharmacy and Wellness Store",
+      "type": "pharmacy",
+      "lat": 30.4485853,
+      "lon": -84.2617971,
+      "distance_km": 2.14,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Linda Maynard, MD Internal Medicine",
+      "type": "doctors",
+      "lat": 30.4477215,
+      "lon": -84.2609252,
+      "distance_km": 2.17,
+      "address": "1339, Mahan Drive, Tallahassee, FL, 32308",
+      "phone": null,
+      "website": "http://doctormaynard.com"
+    },
+    {
+      "name": "DaVita",
+      "type": "clinic",
+      "lat": 30.4173875,
+      "lon": -84.2819812,
+      "distance_km": 2.33,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Whitfield Chiropractic Clinic",
+      "type": "doctors",
+      "lat": 30.4548175,
+      "lon": -84.2643503,
+      "distance_km": 2.41,
+      "address": "1216, Miccosukee Road, Tallahassee, FL, 32308",
+      "phone": null,
+      "website": "https://whitfieldchiro.com/"
+    },
+    {
+      "name": "Patients First",
+      "type": "clinic",
+      "lat": 30.4492646,
+      "lon": -84.2570196,
+      "distance_km": 2.58,
+      "address": "1705, Mahan Drive, Tallahassee, FL, 32308",
+      "phone": "+1-850-877-7164",
+      "website": "https://patientsfirst.com/location/mahan/"
+    },
+    {
+      "name": "Cunningham Chiropractic",
+      "type": "doctors",
+      "lat": 30.4569302,
+      "lon": -84.2634269,
+      "distance_km": 2.65,
+      "address": "1319, East 7th Avenue, Tallahassee, FL",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Patients First",
+      "type": "doctors",
+      "lat": 30.4625112,
+      "lon": -84.2822873,
+      "distance_km": 2.7,
+      "address": "1690, North Monroe Street, Tallahassee, FL, 32303",
+      "phone": null,
+      "website": "https://www.patientsfirst.com/"
+    },
+    {
+      "name": "Lake Ella Pharmacy",
+      "type": "pharmacy",
+      "lat": 30.4629765,
+      "lon": -84.281821,
+      "distance_km": 2.75,
+      "address": null,
+      "phone": null,
+      "website": "http://www.lakeellapharmacy.net/"
+    },
+    {
+      "name": "Professional Office Building (POB)",
+      "type": "doctors",
+      "lat": 30.4574262,
+      "lon": -84.2624529,
+      "distance_km": 2.75,
+      "address": "Centerville Road, 1401",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "doctors",
+      "lat": 30.4569319,
+      "lon": -84.2607963,
+      "distance_km": 2.82,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Professional Office Building (POB)",
+      "type": "doctors",
+      "lat": 30.4578477,
+      "lon": -84.2616927,
+      "distance_km": 2.84,
+      "address": "1405, Centerville Road",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Tallahassee Ear, Nose, and Throat",
+      "type": "doctors",
+      "lat": 30.4579765,
+      "lon": -84.2616084,
+      "distance_km": 2.85,
+      "address": "1405, Centerville Road, Tallahassee, 32308",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Tallahassee Memorial HealthCare",
+      "type": "hospital",
+      "lat": 30.4574798,
+      "lon": -84.2610336,
+      "distance_km": 2.85,
+      "address": "1300, Miccosukee Road, Tallahassee, FL, 32308",
+      "phone": null,
+      "website": "https://www.tmh.org/"
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "doctors",
+      "lat": 30.4572233,
+      "lon": -84.2603409,
+      "distance_km": 2.87,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "doctors",
+      "lat": 30.4571837,
+      "lon": -84.2599003,
+      "distance_km": 2.9,
+      "address": null,
+      "phone": null,
+      "website": null
+    }
+  ],
+  "44.954_-93.09_25.0": [
+    {
+      "name": "Regions Hospital",
+      "type": "hospital",
+      "lat": 44.9558573,
+      "lon": -93.095346,
+      "distance_km": 0.48,
+      "address": "640, Jackson Street, Saint Paul, 55101",
+      "phone": "+1 621 254 3456",
+      "website": "https://www.regionshospital.com/"
+    },
+    {
+      "name": "Public Health Center - Clinic 555",
+      "type": "clinic",
+      "lat": 44.9505807,
+      "lon": -93.0982132,
+      "distance_km": 0.73,
+      "address": "555, Cedar Street, Saint Paul, MN, 55101",
+      "phone": "+1-651-266-2400",
+      "website": "https://www.ramseycounty.us/residents/health-medical/clinics-services/sexual-reproductive-health"
+    },
+    {
+      "name": "Walgreens",
+      "type": "pharmacy",
+      "lat": 44.9468336,
+      "lon": -93.0952437,
+      "distance_km": 0.87,
+      "address": "398, Wabasha Street North, Saint Paul, MN, 55102",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "St. Joseph's Hospital",
+      "type": "hospital",
+      "lat": 44.9487078,
+      "lon": -93.1004896,
+      "distance_km": 0.99,
+      "address": "45, West 10th Street, Saint Paul, 55102",
+      "phone": "+1 651 232 3000",
+      "website": "https://www.healtheast.org/st-josephs-hospital/about/about.html"
+    },
+    {
+      "name": "HealthPartners Specialty Center 401 Building",
+      "type": "clinic",
+      "lat": 44.964889,
+      "lon": -93.0844197,
+      "distance_km": 1.32,
+      "address": "401, Phalen Boulevard, Saint Paul, MN, 55130",
+      "phone": "+1-651-254-7400",
+      "website": "https://www.healthpartners.com/care/find/location/centers/healthpartners/st-paul/401-specialty-center/"
+    },
+    {
+      "name": "HealthPartners Specialty Center 435 Building",
+      "type": "clinic",
+      "lat": 44.9656462,
+      "lon": -93.0825013,
+      "distance_km": 1.45,
+      "address": "435, Phalen Boulevard, Saint Paul, MN, 55130",
+      "phone": "+1- 651-254-7400",
+      "website": "https://www.healthpartners.com/care/find/location/centers/healthpartners/st-paul/435-specialty-center/"
+    },
+    {
+      "name": "United Hospital",
+      "type": "hospital",
+      "lat": 44.9431094,
+      "lon": -93.1077998,
+      "distance_km": 1.83,
+      "address": "333, Smith Avenue North, Saint Paul, 55102",
+      "phone": "+1 651 241 8000",
+      "website": "https://www.allinahealth.org/United-Hospital/"
+    },
+    {
+      "name": "United Hospital",
+      "type": "hospital",
+      "lat": 44.9428794,
+      "lon": -93.1080825,
+      "distance_km": 1.86,
+      "address": "333, North Smith Avenue, Saint Paul, MN, 55102",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Health Partners St Paul Clinic",
+      "type": "clinic",
+      "lat": 44.9368063,
+      "lon": -93.0880901,
+      "distance_km": 1.88,
+      "address": "205, Wabasha Street South, Saint Paul, MN, 55107",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Children's Minnesota - St. Paul Clinic",
+      "type": "hospital",
+      "lat": 44.9423527,
+      "lon": -93.1095362,
+      "distance_km": 1.99,
+      "address": "347, North Smith Avenue, Saint Paul, MN, 55102",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "M Health Fairview Rice Street Clinic",
+      "type": "clinic",
+      "lat": 44.9707687,
+      "lon": -93.1056049,
+      "distance_km": 2.26,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "St. Paul Dermatology Ltd",
+      "type": "doctors",
+      "lat": 44.9461617,
+      "lon": -93.1177421,
+      "distance_km": 2.34,
+      "address": "400, Selby Avenue, Saint Paul, MN, 55102",
+      "phone": null,
+      "website": "https://www.saintpauldermatology.com/"
+    },
+    {
+      "name": "East Side Family Clinic",
+      "type": "clinic",
+      "lat": 44.9639189,
+      "lon": -93.0627852,
+      "distance_km": 2.42,
+      "address": "895, East 7th Street, Saint Paul, 55104",
+      "phone": "+1 651 602 7500",
+      "website": "http://www.westsidechs.org/programs.php?clinic=5"
+    },
+    {
+      "name": "West Side Community Health Services",
+      "type": "clinic",
+      "lat": 44.931648,
+      "lon": -93.0805525,
+      "distance_km": 2.56,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "La Clinica",
+      "type": "clinic",
+      "lat": 44.930142,
+      "lon": -93.0780768,
+      "distance_km": 2.78,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Health Foundations",
+      "type": "clinic",
+      "lat": 44.9397194,
+      "lon": -93.1409685,
+      "distance_km": 4.3,
+      "address": "968, Grand Avenue, Saint Paul, MN, 55105",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Entira Family Clinics",
+      "type": "clinic",
+      "lat": 44.9760321,
+      "lon": -93.0419947,
+      "distance_km": 4.52,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Premier Health",
+      "type": "doctors",
+      "lat": 44.9135112,
+      "lon": -93.0809996,
+      "distance_km": 4.52,
+      "address": "1089, Robert Street South, West St Paul, MN, 55118",
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "Unnamed Facility",
+      "type": "pharmacy",
+      "lat": 44.9927148,
+      "lon": -93.1065149,
+      "distance_km": 4.53,
+      "address": null,
+      "phone": null,
+      "website": null
+    },
+    {
+      "name": "CVS Pharmacy",
+      "type": "pharmacy",
+      "lat": 44.9398424,
+      "lon": -93.1442338,
+      "distance_km": 4.54,
+      "address": "1040, Grand Avenue, Saint Paul, MN, 55105",
+      "phone": "+1-651-224-2155",
+      "website": "https://www.cvs.com/store-locator/saint-paul-mn-pharmacies/1040-grand-ave-saint-paul-mn-55105/storeid=5161"
+    }
+  ]
+}

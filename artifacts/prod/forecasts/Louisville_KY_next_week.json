@@ -1,0 +1,64 @@
+{
+  "region": "Louisville_KY",
+  "epiweek": 202601,
+  "wili_pred": 1.8948028087615967,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 2.15,
+      "tminC": -0.9,
+      "tmaxC": 5.2,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 2.75,
+      "tminC": -0.8,
+      "tmaxC": 6.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 6.9,
+      "tminC": 3.9,
+      "tmaxC": 9.9,
+      "prcp_mm": 0.1
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 2.2,
+      "tminC": 0.7,
+      "tmaxC": 3.7,
+      "prcp_mm": 0.4
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -0.050000000000000044,
+      "tminC": -3.0,
+      "tmaxC": 2.9,
+      "prcp_mm": 2.7
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -7.25,
+      "tminC": -10.3,
+      "tmaxC": -4.2,
+      "prcp_mm": 0.3
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -9.7,
+      "tminC": -11.6,
+      "tmaxC": -7.8,
+      "prcp_mm": 1.5
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -0.42857142857142855,
+    "tmin": -11.6,
+    "tmax": 9.9,
+    "prcp": 5.0
+  }
+}

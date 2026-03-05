@@ -1,0 +1,64 @@
+{
+  "region": "Albuquerque_NM",
+  "epiweek": 202601,
+  "wili_pred": 0.3157002925872803,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 7.300000000000001,
+      "tminC": -0.7,
+      "tmaxC": 15.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 7.2,
+      "tminC": -0.7,
+      "tmaxC": 15.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 10.6,
+      "tminC": 5.0,
+      "tmaxC": 16.2,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 11.850000000000001,
+      "tminC": 6.4,
+      "tmaxC": 17.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 10.600000000000001,
+      "tminC": 6.4,
+      "tmaxC": 14.8,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 10.65,
+      "tminC": 6.3,
+      "tmaxC": 15.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 7.85,
+      "tminC": 2.2,
+      "tmaxC": 13.5,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 9.435714285714285,
+    "tmin": -0.7,
+    "tmax": 17.3,
+    "prcp": 0.0
+  }
+}

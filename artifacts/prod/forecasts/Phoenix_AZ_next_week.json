@@ -1,0 +1,64 @@
+{
+  "region": "Phoenix_AZ",
+  "epiweek": 202601,
+  "wili_pred": 1.9289716482162476,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 15.5,
+      "tminC": 6.9,
+      "tmaxC": 24.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 16.75,
+      "tminC": 7.1,
+      "tmaxC": 26.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 20.15,
+      "tminC": 17.0,
+      "tmaxC": 23.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 20.85,
+      "tminC": 17.6,
+      "tmaxC": 24.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 21.049999999999997,
+      "tminC": 18.2,
+      "tmaxC": 23.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 20.85,
+      "tminC": 18.1,
+      "tmaxC": 23.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 20.65,
+      "tminC": 17.9,
+      "tmaxC": 23.4,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 19.400000000000002,
+    "tmin": 6.9,
+    "tmax": 26.4,
+    "prcp": 0.0
+  }
+}

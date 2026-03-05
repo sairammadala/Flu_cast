@@ -1,0 +1,64 @@
+{
+  "region": "Seattle_WA",
+  "epiweek": 202601,
+  "wili_pred": 0.3193202614784241,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 11.05,
+      "tminC": 9.2,
+      "tmaxC": 12.9,
+      "prcp_mm": 9.2
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 9.9,
+      "tminC": 7.3,
+      "tmaxC": 12.5,
+      "prcp_mm": 8.7
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 9.75,
+      "tminC": 7.7,
+      "tmaxC": 11.8,
+      "prcp_mm": 5.8
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 9.3,
+      "tminC": 8.0,
+      "tmaxC": 10.6,
+      "prcp_mm": 1.8
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 11.25,
+      "tminC": 9.4,
+      "tmaxC": 13.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 11.850000000000001,
+      "tminC": 10.9,
+      "tmaxC": 12.8,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 10.899999999999999,
+      "tminC": 10.1,
+      "tmaxC": 11.7,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 10.571428571428571,
+    "tmin": 7.3,
+    "tmax": 13.1,
+    "prcp": 25.5
+  }
+}

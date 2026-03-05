@@ -1,0 +1,64 @@
+{
+  "region": "LasVegas_NV",
+  "epiweek": 202601,
+  "wili_pred": 0.32234516739845276,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 12.899999999999999,
+      "tminC": 5.1,
+      "tmaxC": 20.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 14.1,
+      "tminC": 7.2,
+      "tmaxC": 21.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 17.35,
+      "tminC": 14.1,
+      "tmaxC": 20.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 18.25,
+      "tminC": 15.3,
+      "tmaxC": 21.2,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 18.0,
+      "tminC": 15.4,
+      "tmaxC": 20.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 17.45,
+      "tminC": 14.5,
+      "tmaxC": 20.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 17.5,
+      "tminC": 15.0,
+      "tmaxC": 20.0,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 16.507142857142856,
+    "tmin": 5.1,
+    "tmax": 21.2,
+    "prcp": 0.0
+  }
+}

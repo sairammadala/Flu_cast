@@ -1,0 +1,64 @@
+{
+  "region": "Wichita_KS",
+  "epiweek": 202601,
+  "wili_pred": 1.9213303327560425,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 1.0,
+      "tminC": -2.0,
+      "tmaxC": 4.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 6.6,
+      "tminC": 0.2,
+      "tmaxC": 13.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 7.7,
+      "tminC": 4.9,
+      "tmaxC": 10.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 11.3,
+      "tminC": 6.0,
+      "tmaxC": 16.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 7.9,
+      "tminC": 2.8,
+      "tmaxC": 13.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 5.25,
+      "tminC": 1.1,
+      "tmaxC": 9.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 0.5999999999999996,
+      "tminC": -5.4,
+      "tmaxC": 6.6,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 5.764285714285714,
+    "tmin": -5.4,
+    "tmax": 16.6,
+    "prcp": 0.0
+  }
+}

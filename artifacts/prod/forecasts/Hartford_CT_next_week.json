@@ -1,0 +1,64 @@
+{
+  "region": "Hartford_CT",
+  "epiweek": 202601,
+  "wili_pred": 1.8999625444412231,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -2.3,
+      "tminC": -6.8,
+      "tmaxC": 2.2,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -6.95,
+      "tminC": -13.1,
+      "tmaxC": -0.8,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 2.4,
+      "tminC": -0.8,
+      "tmaxC": 5.6,
+      "prcp_mm": 0.8
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 2.35,
+      "tminC": -0.7,
+      "tmaxC": 5.4,
+      "prcp_mm": 2.3
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -0.050000000000000044,
+      "tminC": -1.3,
+      "tmaxC": 1.2,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -2.3,
+      "tminC": -4.1,
+      "tmaxC": -0.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -2.6,
+      "tminC": -4.4,
+      "tmaxC": -0.8,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -1.3499999999999999,
+    "tmin": -13.1,
+    "tmax": 5.6,
+    "prcp": 3.0999999999999996
+  }
+}

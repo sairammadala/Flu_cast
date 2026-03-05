@@ -1,0 +1,64 @@
+{
+  "region": "Portland_OR",
+  "epiweek": 202601,
+  "wili_pred": 1.883954644203186,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 11.95,
+      "tminC": 10.0,
+      "tmaxC": 13.9,
+      "prcp_mm": 10.47
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 10.15,
+      "tminC": 7.3,
+      "tmaxC": 13.0,
+      "prcp_mm": 57.8
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 11.35,
+      "tminC": 8.6,
+      "tmaxC": 14.1,
+      "prcp_mm": 34.08
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 12.7,
+      "tminC": 11.4,
+      "tmaxC": 14.0,
+      "prcp_mm": 13.3
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 12.7,
+      "tminC": 11.1,
+      "tmaxC": 14.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 11.15,
+      "tminC": 8.9,
+      "tmaxC": 13.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 10.75,
+      "tminC": 8.6,
+      "tmaxC": 12.9,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 11.535714285714288,
+    "tmin": 7.3,
+    "tmax": 14.3,
+    "prcp": 115.64999999999999
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "region": "Richmond_VA",
+  "epiweek": 202601,
+  "wili_pred": 0.315079927444458,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -0.09999999999999998,
+      "tminC": -1.8,
+      "tmaxC": 1.6,
+      "prcp_mm": 6.07
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -2.6999999999999997,
+      "tminC": -6.1,
+      "tmaxC": 0.7,
+      "prcp_mm": 2.2
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 3.5500000000000003,
+      "tminC": -0.6,
+      "tmaxC": 7.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 4.25,
+      "tminC": 1.6,
+      "tmaxC": 6.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 5.85,
+      "tminC": 3.1,
+      "tmaxC": 8.6,
+      "prcp_mm": 0.1
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 3.15,
+      "tminC": 0.2,
+      "tmaxC": 6.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -2.65,
+      "tminC": -4.5,
+      "tmaxC": -0.8,
+      "prcp_mm": 3.6
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 1.6214285714285714,
+    "tmin": -6.1,
+    "tmax": 8.6,
+    "prcp": 11.969999999999999
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "region": "SiouxFalls_SD",
+  "epiweek": 202601,
+  "wili_pred": 1.89394211769104,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -6.85,
+      "tminC": -13.6,
+      "tmaxC": -0.1,
+      "prcp_mm": 0.5
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 1.7499999999999998,
+      "tminC": -3.1,
+      "tmaxC": 6.6,
+      "prcp_mm": 0.6
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": -1.25,
+      "tminC": -7.8,
+      "tmaxC": 5.3,
+      "prcp_mm": 1.17
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": -6.65,
+      "tminC": -9.3,
+      "tmaxC": -4.0,
+      "prcp_mm": 4.4
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -13.850000000000001,
+      "tminC": -20.3,
+      "tmaxC": -7.4,
+      "prcp_mm": 0.1
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -17.05,
+      "tminC": -18.5,
+      "tmaxC": -15.6,
+      "prcp_mm": 0.3
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -20.15,
+      "tminC": -25.6,
+      "tmaxC": -14.7,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -9.150000000000002,
+    "tmin": -25.6,
+    "tmax": 6.6,
+    "prcp": 7.069999999999999
+  }
+}

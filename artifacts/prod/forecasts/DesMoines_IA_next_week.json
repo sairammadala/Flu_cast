@@ -1,0 +1,64 @@
+{
+  "region": "DesMoines_IA",
+  "epiweek": 202601,
+  "wili_pred": 1.8888592720031738,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -8.549999999999999,
+      "tminC": -14.2,
+      "tmaxC": -2.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -1.2,
+      "tminC": -6.3,
+      "tmaxC": 3.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 1.2500000000000002,
+      "tminC": -3.9,
+      "tmaxC": 6.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": -3.05,
+      "tminC": -5.6,
+      "tmaxC": -0.5,
+      "prcp_mm": 3.2
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -9.45,
+      "tminC": -15.7,
+      "tmaxC": -3.2,
+      "prcp_mm": 0.1
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -15.549999999999999,
+      "tminC": -16.9,
+      "tmaxC": -14.2,
+      "prcp_mm": 0.6
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -17.5,
+      "tminC": -21.8,
+      "tmaxC": -13.2,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -7.721428571428571,
+    "tmin": -21.8,
+    "tmax": 6.4,
+    "prcp": 3.9000000000000004
+  }
+}

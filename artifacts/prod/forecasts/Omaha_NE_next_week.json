@@ -1,0 +1,64 @@
+{
+  "region": "Omaha_NE",
+  "epiweek": 202601,
+  "wili_pred": 0.3198253810405731,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -3.4000000000000004,
+      "tminC": -9.3,
+      "tmaxC": 2.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 5.45,
+      "tminC": -0.4,
+      "tmaxC": 11.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 4.85,
+      "tminC": -2.5,
+      "tmaxC": 12.2,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 1.4499999999999997,
+      "tminC": -2.2,
+      "tmaxC": 5.1,
+      "prcp_mm": 0.8
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -6.8,
+      "tminC": -12.4,
+      "tmaxC": -1.2,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -12.7,
+      "tminC": -13.5,
+      "tmaxC": -11.9,
+      "prcp_mm": 2.1
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -18.55,
+      "tminC": -24.7,
+      "tmaxC": -12.4,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -4.242857142857143,
+    "tmin": -24.7,
+    "tmax": 12.2,
+    "prcp": 2.9000000000000004
+  }
+}

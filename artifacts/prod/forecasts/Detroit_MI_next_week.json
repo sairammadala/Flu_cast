@@ -1,0 +1,64 @@
+{
+  "region": "Detroit_MI",
+  "epiweek": 202601,
+  "wili_pred": 1.8973220586776733,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -6.35,
+      "tminC": -9.9,
+      "tmaxC": -2.8,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -5.35,
+      "tminC": -10.6,
+      "tmaxC": -0.1,
+      "prcp_mm": 0.3
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 0.8,
+      "tminC": -0.6,
+      "tmaxC": 2.2,
+      "prcp_mm": 12.8
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": -3.1500000000000004,
+      "tminC": -5.9,
+      "tmaxC": -0.4,
+      "prcp_mm": 0.7
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -4.0,
+      "tminC": -5.9,
+      "tmaxC": -2.1,
+      "prcp_mm": 1.1
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -9.7,
+      "tminC": -12.4,
+      "tmaxC": -7.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -6.75,
+      "tminC": -8.6,
+      "tmaxC": -4.9,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -4.928571428571429,
+    "tmin": -12.4,
+    "tmax": 2.2,
+    "prcp": 14.9
+  }
+}

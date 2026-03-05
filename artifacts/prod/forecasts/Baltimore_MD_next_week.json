@@ -1,0 +1,64 @@
+{
+  "region": "Baltimore_MD",
+  "epiweek": 202601,
+  "wili_pred": 1.9246606826782227,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -0.4,
+      "tminC": -2.5,
+      "tmaxC": 1.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -2.5,
+      "tminC": -7.7,
+      "tmaxC": 2.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 1.9,
+      "tminC": -2.8,
+      "tmaxC": 6.6,
+      "prcp_mm": 0.6
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 3.5,
+      "tminC": -0.2,
+      "tmaxC": 7.2,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 2.25,
+      "tminC": 0.1,
+      "tmaxC": 4.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 2.9499999999999997,
+      "tminC": 0.8,
+      "tmaxC": 5.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -0.8,
+      "tminC": -5.5,
+      "tmaxC": 3.9,
+      "prcp_mm": 3.3
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 0.9857142857142857,
+    "tmin": -7.7,
+    "tmax": 7.2,
+    "prcp": 3.9
+  }
+}

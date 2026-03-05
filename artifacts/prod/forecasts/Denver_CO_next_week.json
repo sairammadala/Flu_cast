@@ -1,0 +1,64 @@
+{
+  "region": "Denver_CO",
+  "epiweek": 202601,
+  "wili_pred": 1.9343019723892212,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 4.2,
+      "tminC": -3.5,
+      "tmaxC": 11.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 8.9,
+      "tminC": 0.8,
+      "tmaxC": 17.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 8.35,
+      "tminC": 3.9,
+      "tmaxC": 12.8,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 11.15,
+      "tminC": 7.5,
+      "tmaxC": 14.8,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 4.65,
+      "tminC": -0.2,
+      "tmaxC": 9.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 2.85,
+      "tminC": 0.3,
+      "tmaxC": 5.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 4.95,
+      "tminC": -1.4,
+      "tmaxC": 11.3,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 6.435714285714286,
+    "tmin": -3.5,
+    "tmax": 17.0,
+    "prcp": 0.0
+  }
+}

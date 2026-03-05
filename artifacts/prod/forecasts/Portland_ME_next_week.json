@@ -1,0 +1,64 @@
+{
+  "region": "Portland_ME",
+  "epiweek": 202601,
+  "wili_pred": 1.8727397918701172,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -4.95,
+      "tminC": -8.8,
+      "tmaxC": -1.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -8.7,
+      "tminC": -13.2,
+      "tmaxC": -4.2,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 0.55,
+      "tminC": -3.6,
+      "tmaxC": 4.7,
+      "prcp_mm": 4.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 1.5,
+      "tminC": -2.2,
+      "tmaxC": 5.2,
+      "prcp_mm": 3.7
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -3.65,
+      "tminC": -5.3,
+      "tmaxC": -2.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -3.9000000000000004,
+      "tminC": -5.2,
+      "tmaxC": -2.6,
+      "prcp_mm": 0.6
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -5.05,
+      "tminC": -7.2,
+      "tmaxC": -2.9,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -3.457142857142857,
+    "tmin": -13.2,
+    "tmax": 5.2,
+    "prcp": 8.3
+  }
+}

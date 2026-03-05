@@ -1,0 +1,64 @@
+{
+  "region": "Fargo_ND",
+  "epiweek": 202601,
+  "wili_pred": 1.880018949508667,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -11.65,
+      "tminC": -17.1,
+      "tmaxC": -6.2,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -2.65,
+      "tminC": -8.1,
+      "tmaxC": 2.8,
+      "prcp_mm": 4.75
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": -9.8,
+      "tminC": -16.5,
+      "tmaxC": -3.1,
+      "prcp_mm": 7.92
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": -15.65,
+      "tminC": -20.3,
+      "tmaxC": -11.0,
+      "prcp_mm": 1.5
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -19.0,
+      "tminC": -26.8,
+      "tmaxC": -11.2,
+      "prcp_mm": 0.4
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -28.400000000000002,
+      "tminC": -35.2,
+      "tmaxC": -21.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -25.35,
+      "tminC": -34.1,
+      "tmaxC": -16.6,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -16.071428571428573,
+    "tmin": -35.2,
+    "tmax": 2.8,
+    "prcp": 14.57
+  }
+}

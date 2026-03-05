@@ -1,0 +1,64 @@
+{
+  "region": "Washington_DC",
+  "epiweek": 202601,
+  "wili_pred": 1.9142966270446777,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 0.5499999999999999,
+      "tminC": -1.2,
+      "tmaxC": 2.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -2.35,
+      "tminC": -6.5,
+      "tmaxC": 1.8,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 3.1500000000000004,
+      "tminC": -0.6,
+      "tmaxC": 6.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 4.55,
+      "tminC": 2.0,
+      "tmaxC": 7.1,
+      "prcp_mm": 0.1
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 2.4,
+      "tminC": 0.6,
+      "tmaxC": 4.2,
+      "prcp_mm": 2.1
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -0.44999999999999996,
+      "tminC": -3.9,
+      "tmaxC": 3.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -4.2,
+      "tminC": -5.4,
+      "tmaxC": -3.0,
+      "prcp_mm": 0.9
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 0.5214285714285715,
+    "tmin": -6.5,
+    "tmax": 7.1,
+    "prcp": 3.1
+  }
+}

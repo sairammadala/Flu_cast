@@ -1,0 +1,64 @@
+{
+  "region": "Miami_FL",
+  "epiweek": 202601,
+  "wili_pred": 1.9041000604629517,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 25.95,
+      "tminC": 22.9,
+      "tmaxC": 29.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 20.9,
+      "tminC": 17.8,
+      "tmaxC": 24.0,
+      "prcp_mm": 0.6
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 22.95,
+      "tminC": 20.9,
+      "tmaxC": 25.0,
+      "prcp_mm": 0.4
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 23.5,
+      "tminC": 20.9,
+      "tmaxC": 26.1,
+      "prcp_mm": 0.8
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 23.65,
+      "tminC": 22.4,
+      "tmaxC": 24.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 24.85,
+      "tminC": 24.2,
+      "tmaxC": 25.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 24.15,
+      "tminC": 23.0,
+      "tmaxC": 25.3,
+      "prcp_mm": 2.7
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 23.707142857142856,
+    "tmin": 17.8,
+    "tmax": 29.0,
+    "prcp": 4.5
+  }
+}

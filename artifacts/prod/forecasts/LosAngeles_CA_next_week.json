@@ -1,0 +1,64 @@
+{
+  "region": "LosAngeles_CA",
+  "epiweek": 202601,
+  "wili_pred": 1.9285359382629395,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 18.200000000000003,
+      "tminC": 9.8,
+      "tmaxC": 26.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 21.5,
+      "tminC": 14.0,
+      "tmaxC": 29.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 22.75,
+      "tminC": 18.9,
+      "tmaxC": 26.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 21.65,
+      "tminC": 18.3,
+      "tmaxC": 25.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 20.450000000000003,
+      "tminC": 17.3,
+      "tmaxC": 23.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 19.35,
+      "tminC": 16.4,
+      "tmaxC": 22.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 19.5,
+      "tminC": 16.7,
+      "tmaxC": 22.3,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 20.485714285714288,
+    "tmin": 9.8,
+    "tmax": 29.0,
+    "prcp": 0.0
+  }
+}

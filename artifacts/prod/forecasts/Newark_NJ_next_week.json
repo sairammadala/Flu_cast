@@ -1,0 +1,64 @@
+{
+  "region": "Newark_NJ",
+  "epiweek": 202601,
+  "wili_pred": 1.9097540378570557,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -0.75,
+      "tminC": -4.8,
+      "tmaxC": 3.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -4.3999999999999995,
+      "tminC": -10.6,
+      "tmaxC": 1.8,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 3.15,
+      "tminC": 0.3,
+      "tmaxC": 6.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 4.1000000000000005,
+      "tminC": 1.8,
+      "tmaxC": 6.4,
+      "prcp_mm": 0.6
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 1.7999999999999998,
+      "tminC": -0.2,
+      "tmaxC": 3.8,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -0.5,
+      "tminC": -3.5,
+      "tmaxC": 2.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -2.3,
+      "tminC": -3.6,
+      "tmaxC": -1.0,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 0.15714285714285728,
+    "tmin": -10.6,
+    "tmax": 6.4,
+    "prcp": 0.6
+  }
+}

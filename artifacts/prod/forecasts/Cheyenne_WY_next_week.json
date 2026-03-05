@@ -1,0 +1,64 @@
+{
+  "region": "Cheyenne_WY",
+  "epiweek": 202601,
+  "wili_pred": 1.9063301086425781,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 2.25,
+      "tminC": -3.4,
+      "tmaxC": 7.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 6.8,
+      "tminC": 1.5,
+      "tmaxC": 12.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 5.8,
+      "tminC": 1.2,
+      "tmaxC": 10.4,
+      "prcp_mm": 0.2
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 5.3500000000000005,
+      "tminC": -0.2,
+      "tmaxC": 10.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -5.25,
+      "tminC": -9.7,
+      "tmaxC": -0.8,
+      "prcp_mm": 13.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -0.8500000000000001,
+      "tminC": -9.4,
+      "tmaxC": 7.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 0.20000000000000018,
+      "tminC": -10.2,
+      "tmaxC": 10.6,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 2.0428571428571436,
+    "tmin": -10.2,
+    "tmax": 12.1,
+    "prcp": 13.2
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "region": "Manchester_NH",
+  "epiweek": 202601,
+  "wili_pred": 1.9018791913986206,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -6.05,
+      "tminC": -11.0,
+      "tmaxC": -1.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -10.4,
+      "tminC": -16.1,
+      "tmaxC": -4.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": -0.7000000000000002,
+      "tminC": -5.2,
+      "tmaxC": 3.8,
+      "prcp_mm": 3.9
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": -0.1499999999999999,
+      "tminC": -4.5,
+      "tmaxC": 4.2,
+      "prcp_mm": 5.1
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -4.1,
+      "tminC": -6.3,
+      "tmaxC": -1.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -4.699999999999999,
+      "tminC": -7.1,
+      "tmaxC": -2.3,
+      "prcp_mm": 0.6
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -5.5,
+      "tminC": -8.0,
+      "tmaxC": -3.0,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -4.514285714285714,
+    "tmin": -16.1,
+    "tmax": 4.2,
+    "prcp": 9.6
+  }
+}

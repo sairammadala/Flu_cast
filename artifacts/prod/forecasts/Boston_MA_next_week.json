@@ -1,0 +1,64 @@
+{
+  "region": "Boston_MA",
+  "epiweek": 202601,
+  "wili_pred": 1.9120564460754395,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -3.3499999999999996,
+      "tminC": -8.2,
+      "tmaxC": 1.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -8.1,
+      "tminC": -14.9,
+      "tmaxC": -1.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 3.05,
+      "tminC": -1.4,
+      "tmaxC": 7.5,
+      "prcp_mm": 1.3
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 3.5,
+      "tminC": -0.8,
+      "tmaxC": 7.8,
+      "prcp_mm": 2.3
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -0.25,
+      "tminC": -1.2,
+      "tmaxC": 0.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -1.0499999999999998,
+      "tminC": -3.4,
+      "tmaxC": 1.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -2.6,
+      "tminC": -4.2,
+      "tmaxC": -1.0,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -1.257142857142857,
+    "tmin": -14.9,
+    "tmax": 7.8,
+    "prcp": 3.5999999999999996
+  }
+}

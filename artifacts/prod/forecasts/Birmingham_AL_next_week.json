@@ -1,0 +1,64 @@
+{
+  "region": "Birmingham_AL",
+  "epiweek": 202601,
+  "wili_pred": 1.9095771312713623,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 6.4,
+      "tminC": 5.0,
+      "tmaxC": 7.8,
+      "prcp_mm": 1.4
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 3.5999999999999996,
+      "tminC": -0.9,
+      "tmaxC": 8.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 10.149999999999999,
+      "tminC": 4.6,
+      "tmaxC": 15.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 8.65,
+      "tminC": 3.6,
+      "tmaxC": 13.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 10.9,
+      "tminC": 7.4,
+      "tmaxC": 14.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 4.75,
+      "tminC": -0.1,
+      "tmaxC": 9.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 2.55,
+      "tminC": -1.9,
+      "tmaxC": 7.0,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 6.7142857142857135,
+    "tmin": -1.9,
+    "tmax": 15.7,
+    "prcp": 1.4
+  }
+}

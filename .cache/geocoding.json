@@ -1,0 +1,22 @@
+{
+  "fwd:21228": {
+    "query": "21228",
+    "lat": 39.2782435,
+    "lon": -76.7422569,
+    "city": null,
+    "state_abbr": "MD",
+    "zip": "21228",
+    "formatted_address": "21228, Baltimore County, Maryland, United States",
+    "provider": "nominatim"
+  },
+  "fwd:21229": {
+    "query": "21229",
+    "lat": 39.2852309,
+    "lon": -76.68938,
+    "city": "Baltimore",
+    "state_abbr": "MD",
+    "zip": "21229",
+    "formatted_address": "21229, Baltimore, Maryland, United States",
+    "provider": "nominatim"
+  }
+}

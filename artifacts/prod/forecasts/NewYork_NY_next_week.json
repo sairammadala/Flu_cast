@@ -1,0 +1,64 @@
+{
+  "region": "NewYork_NY",
+  "epiweek": 202601,
+  "wili_pred": 0.48792552947998047,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -0.4500000000000002,
+      "tminC": -5.0,
+      "tmaxC": 4.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -4.5,
+      "tminC": -11.0,
+      "tmaxC": 2.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 3.65,
+      "tminC": 0.8,
+      "tmaxC": 6.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 4.25,
+      "tminC": 2.0,
+      "tmaxC": 6.5,
+      "prcp_mm": 0.5
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 1.85,
+      "tminC": 0.1,
+      "tmaxC": 3.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -0.19999999999999996,
+      "tminC": -3.4,
+      "tmaxC": 3.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -2.3,
+      "tminC": -3.5,
+      "tmaxC": -1.1,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 0.32857142857142857,
+    "tmin": -11.0,
+    "tmax": 6.5,
+    "prcp": 0.5
+  }
+}

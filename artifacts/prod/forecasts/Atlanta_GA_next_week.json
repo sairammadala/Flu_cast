@@ -1,0 +1,64 @@
+{
+  "region": "Atlanta_GA",
+  "epiweek": 202601,
+  "wili_pred": 1.921729326248169,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 6.0,
+      "tminC": 4.4,
+      "tmaxC": 7.6,
+      "prcp_mm": 0.23
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 3.7,
+      "tminC": -0.5,
+      "tmaxC": 7.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 9.4,
+      "tminC": 4.0,
+      "tmaxC": 14.8,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 8.0,
+      "tminC": 3.6,
+      "tmaxC": 12.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 11.0,
+      "tminC": 6.9,
+      "tmaxC": 15.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 6.2,
+      "tminC": 1.9,
+      "tmaxC": 10.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 3.5999999999999996,
+      "tminC": 0.1,
+      "tmaxC": 7.1,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 6.842857142857143,
+    "tmin": -0.5,
+    "tmax": 15.1,
+    "prcp": 0.23
+  }
+}

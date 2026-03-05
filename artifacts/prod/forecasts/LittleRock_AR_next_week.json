@@ -1,0 +1,64 @@
+{
+  "region": "LittleRock_AR",
+  "epiweek": 202601,
+  "wili_pred": 0.32712113857269287,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 4.1,
+      "tminC": 0.2,
+      "tmaxC": 8.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 5.6000000000000005,
+      "tminC": -0.1,
+      "tmaxC": 11.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 11.55,
+      "tminC": 7.4,
+      "tmaxC": 15.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 8.8,
+      "tminC": 3.2,
+      "tmaxC": 14.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 7.95,
+      "tminC": 5.4,
+      "tmaxC": 10.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 1.5999999999999999,
+      "tminC": -1.9,
+      "tmaxC": 5.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -1.0000000000000002,
+      "tminC": -4.4,
+      "tmaxC": 2.4,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 5.514285714285714,
+    "tmin": -4.4,
+    "tmax": 15.7,
+    "prcp": 0.0
+  }
+}

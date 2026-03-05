@@ -1,0 +1,64 @@
+{
+  "region": "Nashville_TN",
+  "epiweek": 202601,
+  "wili_pred": 1.9138693809509277,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 3.5500000000000003,
+      "tminC": 1.2,
+      "tmaxC": 5.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 3.6999999999999997,
+      "tminC": -0.8,
+      "tmaxC": 8.2,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 9.05,
+      "tminC": 5.5,
+      "tmaxC": 12.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 5.05,
+      "tminC": 1.2,
+      "tmaxC": 8.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 5.05,
+      "tminC": 2.8,
+      "tmaxC": 7.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -1.5499999999999998,
+      "tminC": -4.6,
+      "tmaxC": 1.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -5.35,
+      "tminC": -8.1,
+      "tmaxC": -2.6,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 2.7857142857142856,
+    "tmin": -8.1,
+    "tmax": 12.6,
+    "prcp": 0.0
+  }
+}

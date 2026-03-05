@@ -1,0 +1,64 @@
+{
+  "region": "Providence_RI",
+  "epiweek": 202601,
+  "wili_pred": 1.927521824836731,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -2.25,
+      "tminC": -7.2,
+      "tmaxC": 2.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -7.050000000000001,
+      "tminC": -13.3,
+      "tmaxC": -0.8,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 3.05,
+      "tminC": -1.7,
+      "tmaxC": 7.8,
+      "prcp_mm": 0.4
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 3.0999999999999996,
+      "tminC": -1.9,
+      "tmaxC": 8.1,
+      "prcp_mm": 2.2
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -0.25,
+      "tminC": -2.0,
+      "tmaxC": 1.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -1.0,
+      "tminC": -4.3,
+      "tmaxC": 2.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -2.6999999999999997,
+      "tminC": -5.1,
+      "tmaxC": -0.3,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -1.0142857142857145,
+    "tmin": -13.3,
+    "tmax": 8.1,
+    "prcp": 2.6
+  }
+}

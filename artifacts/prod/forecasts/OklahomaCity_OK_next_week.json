@@ -1,0 +1,64 @@
+{
+  "region": "OklahomaCity_OK",
+  "epiweek": 202601,
+  "wili_pred": 1.9326975345611572,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 3.9999999999999996,
+      "tminC": -0.7,
+      "tmaxC": 8.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 10.05,
+      "tminC": 2.6,
+      "tmaxC": 17.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 10.6,
+      "tminC": 7.7,
+      "tmaxC": 13.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 11.45,
+      "tminC": 5.2,
+      "tmaxC": 17.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 6.8,
+      "tminC": 0.9,
+      "tmaxC": 12.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 1.65,
+      "tminC": -4.2,
+      "tmaxC": 7.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -2.4,
+      "tminC": -8.1,
+      "tmaxC": 3.3,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 6.0214285714285705,
+    "tmin": -8.1,
+    "tmax": 17.7,
+    "prcp": 0.0
+  }
+}

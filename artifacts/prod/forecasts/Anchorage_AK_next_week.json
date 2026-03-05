@@ -1,0 +1,64 @@
+{
+  "region": "Anchorage_AK",
+  "epiweek": 202601,
+  "wili_pred": 1.9144773483276367,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -7.7,
+      "tminC": -8.3,
+      "tmaxC": -7.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -8.4,
+      "tminC": -9.9,
+      "tmaxC": -6.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": -10.35,
+      "tminC": -11.2,
+      "tmaxC": -9.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": -9.15,
+      "tminC": -10.0,
+      "tmaxC": -8.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -7.6,
+      "tminC": -8.9,
+      "tmaxC": -6.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -2.8,
+      "tminC": -5.8,
+      "tmaxC": 0.2,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -3.3000000000000003,
+      "tminC": -6.9,
+      "tmaxC": 0.3,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -7.042857142857143,
+    "tmin": -11.2,
+    "tmax": 0.3,
+    "prcp": 0.0
+  }
+}

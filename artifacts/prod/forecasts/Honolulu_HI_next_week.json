@@ -1,0 +1,64 @@
+{
+  "region": "Honolulu_HI",
+  "epiweek": 202601,
+  "wili_pred": 1.9204508066177368,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 25.85,
+      "tminC": 23.1,
+      "tmaxC": 28.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 25.4,
+      "tminC": 22.1,
+      "tmaxC": 28.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 23.95,
+      "tminC": 20.4,
+      "tmaxC": 27.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 24.700000000000003,
+      "tminC": 22.3,
+      "tmaxC": 27.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 24.75,
+      "tminC": 22.5,
+      "tmaxC": 27.0,
+      "prcp_mm": 0.3
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 25.25,
+      "tminC": 23.0,
+      "tmaxC": 27.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 25.25,
+      "tminC": 21.5,
+      "tmaxC": 29.0,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 25.021428571428572,
+    "tmin": 20.4,
+    "tmax": 29.0,
+    "prcp": 0.3
+  }
+}

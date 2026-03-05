@@ -1,0 +1,64 @@
+{
+  "region": "Billings_MT",
+  "epiweek": 202601,
+  "wili_pred": 1.8983360528945923,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 4.1,
+      "tminC": 0.5,
+      "tmaxC": 7.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 7.0,
+      "tminC": 3.6,
+      "tmaxC": 10.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 2.3499999999999996,
+      "tminC": 0.1,
+      "tmaxC": 4.6,
+      "prcp_mm": 5.3
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 0.14999999999999947,
+      "tminC": -9.3,
+      "tmaxC": 9.6,
+      "prcp_mm": 19.5
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -11.8,
+      "tminC": -13.5,
+      "tmaxC": -10.1,
+      "prcp_mm": 7.7
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -12.9,
+      "tminC": -16.6,
+      "tmaxC": -9.2,
+      "prcp_mm": 4.2
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -8.95,
+      "tminC": -20.2,
+      "tmaxC": 2.3,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -2.8642857142857148,
+    "tmin": -20.2,
+    "tmax": 10.4,
+    "prcp": 36.7
+  }
+}

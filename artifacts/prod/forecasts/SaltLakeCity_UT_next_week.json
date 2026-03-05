@@ -1,0 +1,64 @@
+{
+  "region": "SaltLakeCity_UT",
+  "epiweek": 202601,
+  "wili_pred": 1.9210989475250244,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 6.15,
+      "tminC": 0.4,
+      "tmaxC": 11.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 7.0,
+      "tminC": 3.4,
+      "tmaxC": 10.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 10.55,
+      "tminC": 8.7,
+      "tmaxC": 12.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 10.8,
+      "tminC": 7.1,
+      "tmaxC": 14.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 10.0,
+      "tminC": 6.6,
+      "tmaxC": 13.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 9.399999999999999,
+      "tminC": 5.6,
+      "tmaxC": 13.2,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 8.95,
+      "tminC": 5.2,
+      "tmaxC": 12.7,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 8.978571428571428,
+    "tmin": 0.4,
+    "tmax": 14.5,
+    "prcp": 0.0
+  }
+}

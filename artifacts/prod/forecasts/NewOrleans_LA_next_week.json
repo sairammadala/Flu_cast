@@ -1,0 +1,64 @@
+{
+  "region": "NewOrleans_LA",
+  "epiweek": 202601,
+  "wili_pred": 0.3197263777256012,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 12.65,
+      "tminC": 10.4,
+      "tmaxC": 14.9,
+      "prcp_mm": 0.2
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 8.049999999999999,
+      "tminC": 3.9,
+      "tmaxC": 12.2,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 16.4,
+      "tminC": 10.9,
+      "tmaxC": 21.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 18.75,
+      "tminC": 14.3,
+      "tmaxC": 23.2,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 19.95,
+      "tminC": 17.5,
+      "tmaxC": 22.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 15.850000000000001,
+      "tminC": 12.4,
+      "tmaxC": 19.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 11.85,
+      "tminC": 9.7,
+      "tmaxC": 14.0,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 14.785714285714286,
+    "tmin": 3.9,
+    "tmax": 23.2,
+    "prcp": 0.2
+  }
+}

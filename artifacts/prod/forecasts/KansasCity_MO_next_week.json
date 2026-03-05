@@ -1,0 +1,64 @@
+{
+  "region": "KansasCity_MO",
+  "epiweek": 202601,
+  "wili_pred": 1.9275448322296143,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -2.35,
+      "tminC": -6.2,
+      "tmaxC": 1.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 5.95,
+      "tminC": -0.5,
+      "tmaxC": 12.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 6.05,
+      "tminC": 2.6,
+      "tmaxC": 9.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 3.95,
+      "tminC": -0.0,
+      "tmaxC": 7.9,
+      "prcp_mm": 0.5
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 2.0,
+      "tminC": -1.3,
+      "tmaxC": 5.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -0.3999999999999999,
+      "tminC": -4.1,
+      "tmaxC": 3.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -5.8,
+      "tminC": -9.9,
+      "tmaxC": -1.7,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 1.3428571428571432,
+    "tmin": -9.9,
+    "tmax": 12.4,
+    "prcp": 0.5
+  }
+}

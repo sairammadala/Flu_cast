@@ -1,0 +1,416 @@
+{
+  "total_states": 51,
+  "successful": 51,
+  "failed": 0,
+  "forecasts": [
+    {
+      "state_abbr": "AL",
+      "state_name": "Alabama",
+      "city": "Birmingham_AL",
+      "wili_pred": 1.9095771312713623,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "AK",
+      "state_name": "Alaska",
+      "city": "Anchorage_AK",
+      "wili_pred": 1.9144773483276367,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "AZ",
+      "state_name": "Arizona",
+      "city": "Phoenix_AZ",
+      "wili_pred": 1.9289716482162476,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "AR",
+      "state_name": "Arkansas",
+      "city": "LittleRock_AR",
+      "wili_pred": 1.9118103981018066,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "CA",
+      "state_name": "California",
+      "city": "LosAngeles_CA",
+      "wili_pred": 1.9277793169021606,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "CO",
+      "state_name": "Colorado",
+      "city": "Denver_CO",
+      "wili_pred": 1.9343019723892212,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "CT",
+      "state_name": "Connecticut",
+      "city": "Hartford_CT",
+      "wili_pred": 1.8999625444412231,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "DE",
+      "state_name": "Delaware",
+      "city": "Wilmington_DE",
+      "wili_pred": 1.9136567115783691,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "DC",
+      "state_name": "District of Columbia",
+      "city": "Washington_DC",
+      "wili_pred": 1.9142966270446777,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "FL",
+      "state_name": "Florida",
+      "city": "Miami_FL",
+      "wili_pred": 1.9041000604629517,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "GA",
+      "state_name": "Georgia",
+      "city": "Atlanta_GA",
+      "wili_pred": 1.921729326248169,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "HI",
+      "state_name": "Hawaii",
+      "city": "Honolulu_HI",
+      "wili_pred": 1.9204508066177368,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "ID",
+      "state_name": "Idaho",
+      "city": "Boise_ID",
+      "wili_pred": 1.9124774932861328,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "IL",
+      "state_name": "Illinois",
+      "city": "Chicago_IL",
+      "wili_pred": 1.89232337474823,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "IN",
+      "state_name": "Indiana",
+      "city": "Indianapolis_IN",
+      "wili_pred": 1.907273530960083,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "IA",
+      "state_name": "Iowa",
+      "city": "DesMoines_IA",
+      "wili_pred": 1.8888592720031738,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "KS",
+      "state_name": "Kansas",
+      "city": "Wichita_KS",
+      "wili_pred": 1.9335262775421143,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "KY",
+      "state_name": "Kentucky",
+      "city": "Louisville_KY",
+      "wili_pred": 1.8948028087615967,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "LA",
+      "state_name": "Louisiana",
+      "city": "NewOrleans_LA",
+      "wili_pred": 1.9292486906051636,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "ME",
+      "state_name": "Maine",
+      "city": "Portland_ME",
+      "wili_pred": 1.8727397918701172,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "MD",
+      "state_name": "Maryland",
+      "city": "Baltimore_MD",
+      "wili_pred": 1.9244937896728516,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "MA",
+      "state_name": "Massachusetts",
+      "city": "Boston_MA",
+      "wili_pred": 1.9120564460754395,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "MI",
+      "state_name": "Michigan",
+      "city": "Detroit_MI",
+      "wili_pred": 1.8973220586776733,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "MN",
+      "state_name": "Minnesota",
+      "city": "Minneapolis_MN",
+      "wili_pred": 1.8996570110321045,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "MS",
+      "state_name": "Mississippi",
+      "city": "Jackson_MS",
+      "wili_pred": 1.9008508920669556,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "MO",
+      "state_name": "Missouri",
+      "city": "KansasCity_MO",
+      "wili_pred": 1.9167897701263428,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "MT",
+      "state_name": "Montana",
+      "city": "Billings_MT",
+      "wili_pred": 1.8983360528945923,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "NE",
+      "state_name": "Nebraska",
+      "city": "Omaha_NE",
+      "wili_pred": 1.8874430656433105,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "NV",
+      "state_name": "Nevada",
+      "city": "LasVegas_NV",
+      "wili_pred": 1.9369410276412964,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "NH",
+      "state_name": "New Hampshire",
+      "city": "Manchester_NH",
+      "wili_pred": 1.9018791913986206,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "NJ",
+      "state_name": "New Jersey",
+      "city": "Newark_NJ",
+      "wili_pred": 1.9097540378570557,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "NM",
+      "state_name": "New Mexico",
+      "city": "Albuquerque_NM",
+      "wili_pred": 1.9145216941833496,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "NY",
+      "state_name": "New York",
+      "city": "NewYork_NY",
+      "wili_pred": 1.9093116521835327,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "NC",
+      "state_name": "North Carolina",
+      "city": "Raleigh_NC",
+      "wili_pred": 1.8902959823608398,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "ND",
+      "state_name": "North Dakota",
+      "city": "Fargo_ND",
+      "wili_pred": 1.880018949508667,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "OH",
+      "state_name": "Ohio",
+      "city": "Columbus_OH",
+      "wili_pred": 1.8947887420654297,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "OK",
+      "state_name": "Oklahoma",
+      "city": "OklahomaCity_OK",
+      "wili_pred": 1.9326975345611572,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "OR",
+      "state_name": "Oregon",
+      "city": "Portland_OR",
+      "wili_pred": 1.883954644203186,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "PA",
+      "state_name": "Pennsylvania",
+      "city": "Philadelphia_PA",
+      "wili_pred": 1.9136730432510376,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "RI",
+      "state_name": "Rhode Island",
+      "city": "Providence_RI",
+      "wili_pred": 1.927521824836731,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "SC",
+      "state_name": "South Carolina",
+      "city": "Charleston_SC",
+      "wili_pred": 1.9099973440170288,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "SD",
+      "state_name": "South Dakota",
+      "city": "SiouxFalls_SD",
+      "wili_pred": 1.89394211769104,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "TN",
+      "state_name": "Tennessee",
+      "city": "Nashville_TN",
+      "wili_pred": 1.9138693809509277,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "TX",
+      "state_name": "Texas",
+      "city": "Houston_TX",
+      "wili_pred": 1.922734260559082,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "UT",
+      "state_name": "Utah",
+      "city": "SaltLakeCity_UT",
+      "wili_pred": 1.9210989475250244,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "VT",
+      "state_name": "Vermont",
+      "city": "Burlington_VT",
+      "wili_pred": 0.3137111961841583,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "VA",
+      "state_name": "Virginia",
+      "city": "Richmond_VA",
+      "wili_pred": 0.315079927444458,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "WA",
+      "state_name": "Washington",
+      "city": "Seattle_WA",
+      "wili_pred": 0.3193202614784241,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "WV",
+      "state_name": "West Virginia",
+      "city": "Charleston_WV",
+      "wili_pred": 0.3269580006599426,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "WI",
+      "state_name": "Wisconsin",
+      "city": "Milwaukee_WI",
+      "wili_pred": 0.3082027733325958,
+      "risk": "Low",
+      "epiweek": 202601
+    },
+    {
+      "state_abbr": "WY",
+      "state_name": "Wyoming",
+      "city": "Cheyenne_WY",
+      "wili_pred": 0.323263943195343,
+      "risk": "Low",
+      "epiweek": 202601
+    }
+  ],
+  "errors": []
+}

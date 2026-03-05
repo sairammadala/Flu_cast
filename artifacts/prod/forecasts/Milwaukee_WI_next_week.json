@@ -1,0 +1,64 @@
+{
+  "region": "Milwaukee_WI",
+  "epiweek": 202601,
+  "wili_pred": 0.3060576021671295,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -9.35,
+      "tminC": -14.8,
+      "tmaxC": -3.9,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -2.65,
+      "tminC": -6.8,
+      "tmaxC": 1.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": -0.25,
+      "tminC": -3.5,
+      "tmaxC": 3.0,
+      "prcp_mm": 21.5
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": -7.75,
+      "tminC": -10.9,
+      "tmaxC": -4.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -10.100000000000001,
+      "tminC": -14.8,
+      "tmaxC": -5.4,
+      "prcp_mm": 0.5
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -18.9,
+      "tminC": -22.2,
+      "tmaxC": -15.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -14.55,
+      "tminC": -18.6,
+      "tmaxC": -10.5,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -9.078571428571427,
+    "tmin": -22.2,
+    "tmax": 3.0,
+    "prcp": 22.0
+  }
+}

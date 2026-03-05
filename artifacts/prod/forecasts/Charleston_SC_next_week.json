@@ -1,0 +1,64 @@
+{
+  "region": "Charleston_SC",
+  "epiweek": 202601,
+  "wili_pred": 1.9099973440170288,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": 7.15,
+      "tminC": 5.8,
+      "tmaxC": 8.5,
+      "prcp_mm": 1.4
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 3.7,
+      "tminC": 1.0,
+      "tmaxC": 6.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 9.95,
+      "tminC": 4.5,
+      "tmaxC": 15.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": 12.95,
+      "tminC": 9.9,
+      "tmaxC": 16.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": 13.4,
+      "tminC": 8.5,
+      "tmaxC": 18.3,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": 12.1,
+      "tminC": 8.5,
+      "tmaxC": 15.7,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": 10.6,
+      "tminC": 7.0,
+      "tmaxC": 14.2,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": 9.978571428571428,
+    "tmin": 1.0,
+    "tmax": 18.3,
+    "prcp": 1.4
+  }
+}

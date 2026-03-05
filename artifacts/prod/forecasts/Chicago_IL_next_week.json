@@ -1,0 +1,64 @@
+{
+  "region": "Chicago_IL",
+  "epiweek": 202601,
+  "wili_pred": 1.89232337474823,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -8.6,
+      "tminC": -13.7,
+      "tmaxC": -3.5,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": -3.3999999999999995,
+      "tminC": -8.2,
+      "tmaxC": 1.4,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 0.8999999999999999,
+      "tminC": -1.6,
+      "tmaxC": 3.4,
+      "prcp_mm": 7.4
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": -3.55,
+      "tminC": -4.5,
+      "tmaxC": -2.6,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -7.5,
+      "tminC": -12.3,
+      "tmaxC": -2.7,
+      "prcp_mm": 2.1
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -15.899999999999999,
+      "tminC": -18.7,
+      "tmaxC": -13.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -12.649999999999999,
+      "tminC": -15.1,
+      "tmaxC": -10.2,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -7.242857142857142,
+    "tmin": -18.7,
+    "tmax": 3.4,
+    "prcp": 9.5
+  }
+}

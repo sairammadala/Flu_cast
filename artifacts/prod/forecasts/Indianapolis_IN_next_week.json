@@ -1,0 +1,64 @@
+{
+  "region": "Indianapolis_IN",
+  "epiweek": 202601,
+  "wili_pred": 1.907273530960083,
+  "risk": "Low",
+  "meta_epi_to": "202545",
+  "daily": [
+    {
+      "date": "2025-12-08",
+      "tavgC": -2.75,
+      "tminC": -5.6,
+      "tmaxC": 0.1,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-09",
+      "tavgC": 1.4,
+      "tminC": -3.2,
+      "tmaxC": 6.0,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-10",
+      "tavgC": 4.15,
+      "tminC": 1.4,
+      "tmaxC": 6.9,
+      "prcp_mm": 1.4
+    },
+    {
+      "date": "2025-12-11",
+      "tavgC": -0.15000000000000002,
+      "tminC": -2.0,
+      "tmaxC": 1.7,
+      "prcp_mm": 0.1
+    },
+    {
+      "date": "2025-12-12",
+      "tavgC": -3.7,
+      "tminC": -7.7,
+      "tmaxC": 0.3,
+      "prcp_mm": 4.7
+    },
+    {
+      "date": "2025-12-13",
+      "tavgC": -12.05,
+      "tminC": -15.3,
+      "tmaxC": -8.8,
+      "prcp_mm": 0.0
+    },
+    {
+      "date": "2025-12-14",
+      "tavgC": -10.399999999999999,
+      "tminC": -12.1,
+      "tmaxC": -8.7,
+      "prcp_mm": 0.0
+    }
+  ],
+  "weekly_weather_from_forecast": {
+    "tavg": -3.357142857142857,
+    "tmin": -15.3,
+    "tmax": 6.9,
+    "prcp": 6.2
+  }
+}
